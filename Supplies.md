@@ -9,11 +9,13 @@ The other resources involved in using :green_apple:`Supplies` are:
 
 :zap:`ElectricCharge` is part of the stock game, produced by solar panels, batteries, etc.  Kerbals require 0.01 :zap:`ElectricCharge` per second which can be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 :zap:`ElectricCharge` per second, a single Kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that Kerbals only consume :zap:`ElectricCharge` when they have :green_apple:`Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
 
-Kerbals consume :green_apple:`Supplies` and convert them directly to :poop:`Mulch`:
+Kerbals consume :green_apple:`Supplies` and convert them directly to :poop:`Mulch` while using :zap:`ElectricCharge`.
 
-|                | :green_apple:`Supplies` Consumed | :poop:`Mulch` Produced     |
-|:---------------|:--------------------------------:|:--------------------------:|
-|A single Kerbal | 1.8/hr (.0005 per second)        | 1.8/hr (.0005 per second)  |
+|A single Kerbal                   | Per Hour| Per Second |
+|:---------------------------------|--------:|:----------:|
+| Consumes :green_apple:`Supplies` | 1.8     | 0.0005     |
+| Producing :poop:`Mulch`          | 1.8     | 0.0005     |
+| Using :zap:`ElectricCharge`      | 36.0    | 0.0100     |
 
 Kerbals can go 90 hours without :green_apple:`Supplies` without incident. After 90 hours, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided :green_apple:`Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of :green_apple:`Supplies` can be configured: See the [[configuration]] page for details. 
 
