@@ -17,7 +17,7 @@ Under the USI-LS default settings:
 * Kerbals can only EVA for 1 Kerbin-day (six hours, or 21,600 seconds).
 * 'Vets' (by default, Jebediah, Valentina, Bill, and Bob) and regular Kerbals all will turn into Tourists after 15 days without :green_apple:`Supplies`, but they will not get homesick.
 * If Kerbals are below 25 km on Kerbin, they will not become Tourists even if they do run out of `Supplies`. (They will still _consume_ :green_apple:`Supplies` that are available, however.)
-* Habs and Life Support equipment do not wear out and so never need new ReplacementParts (:gear:`Machinery`).
+* Habs and Life Support equipment do not wear out and so never need new replacement parts (i.e., :gear:`Machinery`).
 
 If you also install the [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki) mod, note that the default settings are slightly harsher than USI-LS alone; prepare for this by recalling all un-supplied or under-supplied Kerbals before making the change if you choose to add MKS (or any harsher LS configuration) to an existing save.
 
