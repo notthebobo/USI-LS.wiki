@@ -136,11 +136,10 @@ Note also that timers and effects count as separate settings. For another extrem
 
 ## Making your Orange Shirts (Veterans) immune to the dangers of Life Support
 
-Set NoSupplyEffectVets, EVAEffectVets and NoHomeEffectVets to 0.
+In game, choose 'none' for "Supply Effect (Vet)", "EVA Effect (Vet)", and "Hab Effect (Vet)".  This is the same as manually setting NoSupplyEffectVets, EVAEffectVets and NoHomeEffectVets to 0.
 
 Note: If your Veteran has already been affected by any of these conditions, switching the configuration to 0 will not return your Veteran to their normal selves.  You will either need to recover, feed, or pamper them back to happiness or you will need to hack your save file to restore their profession.
 
 ## Enabling Habitation
 
-`Habitation` is disabled by default; there are no downsides to being homesick and tired of the vessel your kerbal is in.  To change this, set NoHomeEffect and NoHomeEffectVets to any value from 1 through 5, depending on the desired difficulty.
-
+`Habitation` is disabled by default; there are no downsides to being homesick and tired of the vessel your kerbal is in.  To change this, in game select the appropriate consequence for "Hab Effect (Non-Vet)" and "Hab Effect (Vet)", or manually set NoHomeEffect and NoHomeEffectVets to any value from 1 through 5, depending on the desired difficulty.
