@@ -2,6 +2,16 @@ _Last updated for v0.9.0.0_
 
 USI-LS configuration can be changed within the game using the [Life Support Setup](#life-support-setup) window or manually by changing the [configuration files](#configuration-files).
 
+This page has the following sections:
+
+* Default Settings (default-settings)
+* Changing settings (#changing-settings)
+ * [Life Support Setup](#life-support-setup)
+ * [Configuration Files](#configuration-files)
+* [Common Configuration Changes](#common-configuration-changes)
+
+# Default Settings
+
 Under these default settings:
 
 * A Kerbal consumes 10.8 :green_apple:`Supplies` per Kerbin-day (at a rate of .0005 per second) and produces the same amount of :poop:`Mulch`.
