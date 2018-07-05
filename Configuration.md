@@ -4,8 +4,8 @@ USI-LS configuration can be changed within the game using the [Life Support Setu
 
 This page has the following sections:
 
-* Default Settings (default-settings)
-* Changing settings (#changing-settings)
+* [Default Settings](default-settings)
+* [Changing settings](#changing-settings)
  * [Life Support Setup](#life-support-setup)
  * [Configuration Files](#configuration-files)
 * [Common Configuration Changes](#common-configuration-changes)
