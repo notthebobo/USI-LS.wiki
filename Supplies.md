@@ -2,11 +2,11 @@ _Updated for v0.9.0.0_
 
 This page has the following sections:
 * [Overview](#overview]
-* [Parts](#parts]
+* [Parts](#ls-parts]
 
 # Overview
 
-:green_apple:`Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.), are carried in USI-LS containers. They can be added to your vessel at launch. New :green_apple:`Supplies` can also be created by farming. A single Kerbal consumes .0005 :green_apple:`Supplies` per second, which is 1.8 :green_apple:`Supplies` per hour, or 10.8 :green_apple:`Supplies` per Kerbin-day. 
+:green_apple:`Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.), are the abstraction of everything you consume to live: oxygen, water, food, etc. They are carried in containers and can also be created by converting other resources. 
 
 The other resources involved in using :green_apple:`Supplies` are:
 * :zap:`ElectricCharge`, a stock game resource
@@ -21,7 +21,9 @@ Kerbals consume :green_apple:`Supplies` and convert them directly to :poop:`Mulc
 | Producing :poop:`Mulch`          | 1.8     | 0.0005     |
 | Using :zap:`ElectricCharge`      | 36.0    | 0.0100     |
 
-:zap:`ElectricCharge` is part of the stock game, produced by solar panels, batteries, etc.  Kerbals require 0.01 :zap:`ElectricCharge` per second which can be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 :zap:`ElectricCharge` per second, a single Kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that Kerbals only consume :zap:`ElectricCharge` when they have :green_apple:`Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
+A single Kerbal consumes 0.0005 :green_apple:`Supplies` per second, which is 1.8 :green_apple:`Supplies` per hour, or 10.8 :green_apple:`Supplies` per Kerbin-day, producing the same amount of :poop:`Mulch`.
+
+Kerbals require 0.01 :zap:`ElectricCharge` per second which can be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 :zap:`ElectricCharge` per second, a single Kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that Kerbals only consume :zap:`ElectricCharge` when they have :green_apple:`Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
 
 Kerbals can go 90 hours without :green_apple:`Supplies` without incident. After 90 hours, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided :green_apple:`Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of :green_apple:`Supplies` can be configured: See the [[configuration]] page for details. 
 
