@@ -1,8 +1,8 @@
 _Updated for v0.9.0.0_
 
 This page has the following sections:
-* [Overview](#overview]
-* [Parts](#ls-parts]
+* [Overview](#overview) 
+* [Parts](#ls-parts) 
 
 # Overview
 
