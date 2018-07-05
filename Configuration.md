@@ -1,7 +1,5 @@
 _Last updated for v0.9.0.0_
 
-USI-LS configuration can be changed within the game using the [Life Support Setup](#life-support-setup) window or manually by changing the [configuration files](#configuration-files).
-
 This page has the following sections:
 
 * [Default Settings](#default-settings)
@@ -21,12 +19,16 @@ Under these default settings:
 * If Kerbals are below 25 km on Kerbin, they will not become Tourists even if they do run out of `Supplies`. (They will still _consume_ :green_apple:`Supplies` that are available, however.)
 * Habs and Life Support equipment do not wear out and so never need new ReplacementParts (:gear:`Machinery`).
 
-
 The main two differences between default UKS and default USI-LS are that `Habitation` and 'Wear' are activated in UKS:
 
 * The default penalty for running out of `Habitation` is that Kerbals will become Tourists.
 * Wear refers to the slow degradation of Life Support parts over extended use (eventually, one needs to unclog the filters).  With default settings, life support equipment will require `ReplacementParts` at a rate of approximately one every 46 days.
-# Life Support Setup
+
+# Changing Settings
+
+USI-LS configuration can be changed within the game using the [Life Support Setup](#life-support-setup) window or manually by changing the [configuration files](#configuration-files).
+
+## Life Support Setup
 The Life Support Setup dialog is opened by clicking the USI icon in the bottom right of the Space Center view. It looks like a green cube.
 
 ![](https://i.imgur.com/9WgnuXw.png)
