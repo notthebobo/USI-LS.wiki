@@ -11,7 +11,7 @@ USI-LS changes the game so that Kerbals need two resources to stay alive and hap
 
 :green_apple:`Supplies` are the abstraction of everything you consume to live: oxygen, water, food, etc., while :house:`Habitation` is space to live, work, sleep and move around. USI-LS keeps a timer for each Kerbal for these resources and if any counter runs out, bad things happen to your Kerbal. In the default install, your Kerbal will become a Tourist; he or she won't be able to do anything until the situation is corrected.
 
-The :green-apple:`Supplies` timer has a 'grace period'. This is bonus time _after_ the :green-apple:`Supplies` are used up that you are given. The idea is that your Kerbal can go for a while without food or water. The default value for this is 90 hours, or 15 Kerbin days. During this time your :green-apple:`Supplies` timer will show in negative values.  More detailed information can be found on the [[Supplies]] page.
+The :green_apple:`Supplies` timer has a 'grace period'. This is bonus time _after_ the :green-apple:`Supplies` are used up that you are given. The idea is that your Kerbal can go for a while without food or water. The default value for this is 90 hours, or 15 Kerbin days. During this time your :green-apple:`Supplies` timer will show in negative values.  More detailed information can be found on the [[Supplies]] page.
 
 There are two :house:`Habitation` timers: one for the current vessel your Kerbal is crewing, and one for the total amount of time the Kerbal can be away from Kerbin (in other words, on a mission). More detailed information can be found on the [[Habitation]] page.
 
