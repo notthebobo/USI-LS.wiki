@@ -1,4 +1,26 @@
-# Configuration
+_Last updated for v0.9.0.0_
+
+USI-LS configuration can be changede within the game using the [Life Support Setup](#life-support-setup) window or manually by changing the [configuration files](#configuration-files).
+
+Under these default settings:
+
+* A Kerbal consumes 10.8 :green_apple:`Supplies` per Kerbin-day (at a rate of .0005 per second) and produces the same amount of :poop:`Mulch`.
+* Kerbals can last 15 days without :green_apple:`Supplies`.
+* Kerbals can only EVA for 1 Kerbin-day (six hours, or 21,600 seconds).
+* 'Vets' (by default, Jebediah, Valentina, Bill, and Bob) and regular Kerbals all will turn into Tourists after 15 days without :green_apple:`Supplies`, but they will not get homesick.
+* If Kerbals are below 25 km on Kerbin, they will not become Tourists even if they do run out of `Supplies`. (They will still _consume_ :green_apple:`Supplies` that are available, however.)
+* Habs and Life Support equipment do not wear out and so never need new ReplacementParts (:gear:`Machinery`).
+
+# Life Support Setup
+The Life Support Setup dialog is opened by clicking the USI icon in the bottom right of the Space Center view. It looks like a green cube.
+
+![](https://i.imgur.com/9WgnuXw.png)
+
+All the settings discussed in the Configuration Files section below can be changed from this dialog.
+
+![](https://i.imgur.com/M50xTer.png)
+
+# Configuration Files
 
 There are two configuration files which control USI's settings, one for USI-LS and one for [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki). If you have both USI-LS and the full MKS installed, then you will have two configuration files.
 
@@ -8,8 +30,6 @@ Note also that timers and effects count as separate settings. For another extrem
 
 Default settings in MKS are slightly harsher than USI-LS alone; prepare for this by recalling all un-supplied or under-supplied Kerbals before making the change if you choose to add MKS (or any harsher LS configuration) to an existing save.
 
-_Note the following was last updated for v0.9.0.0_
-
 ## Config File Locations
 * \GameData\UmbraSpaceIndustries\LifeSupport\Settings.cfg
 * \GameData\UmbraSpaceIndustries\MKS\USI-LS.cfg
@@ -18,25 +38,25 @@ _Note the following was last updated for v0.9.0.0_
 
     LIFE_SUPPORT_SETTINGS
     {
-    	SupplyTime = 324000			//How many seconds before Kerbals are affected by no supplies
-    	ECTime = 324000				//How many seconds before Kerbals are affected by no EC
-    	EVATime = 21600				//How many seconds before ill effects on EVA
-    	ECAmount = 0.01				//EC per Kerbal per second						
+    	SupplyTime = 324000		//How many seconds before Kerbals are affected by no supplies
+    	ECTime = 324000			//How many seconds before Kerbals are affected by no EC
+    	EVATime = 21600			//How many seconds before ill effects on EVA
+    	ECAmount = 0.01			//EC per Kerbal per second						
     	SupplyAmount = 0.0005		//Supplies consumed per Kerbal per second
     	WasteAmount = 0.0005		//Mulch produced per Kerbal per second
-    	NoSupplyEffect = 1			//Effect if a Kerbal has no supplies
+    	NoSupplyEffect = 1		//Effect if a Kerbal has no supplies
     	NoSupplyEffectVets = 1		//Effect if a Kerbal is a vet and has no supplies
-    	NoECEffect = 1				//Effect if a Kerbal has no EC
-    	NoECEffectVets = 1			//Effect if a Kerbal is a vet and has no EC
-    	EVAEffect = 1				//Effect if a Kerbal exceeds EVA time		
-    	EVAEffectVets = 1			//Effect if a Kerbal is a vet and exceeds EVA time
-    	NoHomeEffect = 0			//Effect if a Kerbal becomes homesick
+    	NoECEffect = 1			//Effect if a Kerbal has no EC
+    	NoECEffectVets = 1		//Effect if a Kerbal is a vet and has no EC
+    	EVAEffect = 1			//Effect if a Kerbal exceeds EVA time		
+    	EVAEffectVets = 1		//Effect if a Kerbal is a vet and exceeds EVA time
+    	NoHomeEffect = 0		//Effect if a Kerbal becomes homesick
     	NoHomeEffectVets = 0		//Effect if a Kerbal is a vet and becomes homesick
-    	HabMultiplier = 1			//Bonus to hab values (1 = default = 100% of the part's rated value)
+    	HabMultiplier = 1		//Bonus to hab values (1 = default = 100% of the part's rated value)
     	HomeWorldAltitude = 25000	//Altitude on Kerbin that negative effects are removed
-    	BaseHabTime = 0.25			//How long can 1 crew capacity support 1 Kerbal, expressed in Kerbal Months
+    	BaseHabTime = 0.25		//How long can 1 crew capacity support 1 Kerbal, expressed in Kerbal Months
     	ReplacementPartAmount = 0	//How fast life support equipment and habs 'wears out'
-    	HabRange = 150				//How close we need to be to use other vessel's habitation modules and recyclers.
+    	HabRange = 150			//How close we need to be to use other vessel's habitation modules and recyclers.
     	EnableRecyclers = true		//Use resource recyclers?  Not the same as resource converteres like greenhouses!
     	VetNames = Jebediah,Valentina,Bill,Bob	
     	ScoutHabTime = 9180000	
@@ -52,14 +72,6 @@ _Note the following was last updated for v0.9.0.0_
     //  4 = M.I.A. (will eventually respawn)
     //  5 = K.I.A.
 
-Under these default settings:
-
-* A Kerbal consumes 10.8 :green_apple:`Supplies` per Kerbin-day (at a rate of .0005 per second) and produces the same amount of :poop:`Mulch`.
-* Kerbals can last 15 days without :green_apple:`Supplies`.
-* Kerbals can only EVA for 1 Kerbin-day (six hours, or 21,600 seconds).
-* 'Vets' (by default, Jebediah, Valentina, Bill, and Bob) and regular Kerbals all will turn into Tourists after 15 days without :green_apple:`Supplies`, but they will not get homesick.
-* If Kerbals are below 25 km on Kerbin, they will not become Tourists even if they do run out of `Supplies`. (They will still _consume_ :green_apple:`Supplies` that are available, however.)
-* Habs and Life Support equipment do not wear out and so never need new `ReplacementParts`.
 
 ## Common Configuration Changes
 
