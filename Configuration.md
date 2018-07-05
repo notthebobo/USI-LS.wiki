@@ -48,7 +48,7 @@ This image shows the default settings if MKS is also installed.
 
 The Settings.cfg file control USI-LS's settings.
 
-If you also use the [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki) mod, there will be a similar file named USI-LS.cfg. When the settings in two configuration files conflict with one another, USI-LS automatically chooses the harshest combination of settings.  For an extreme example, if there are two configuration files, one where :house:`Habitation` is disabled but running out of :green_apple:`Supplies` will kill a Kerbal, and another where :green_apple:`Supplies` are disabled but running out of :house:`Habitation` is deadly, USI-LS will put them together to make both deadly.
+If you also use the [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) mod, there will be a similar file named USI-LS.cfg. When the settings in two configuration files conflict with one another, USI-LS automatically chooses the harshest combination of settings.  For an extreme example, if there are two configuration files, one where :house:`Habitation` is disabled but running out of :green_apple:`Supplies` will kill a Kerbal, and another where :green_apple:`Supplies` are disabled but running out of :house:`Habitation` is deadly, USI-LS will put them together to make both deadly.
 
 Note also that timers and effects count as separate settings. For another extreme example, a configuration that has no ill effects for Kerbals who run out of :green_apple:`Supplies` but has set "SupplyTime" to zero will make running out of :green_apple:`Supplies` very harsh indeed when loaded along with any configuration that has "NoSupplyEffect" enabled.
 
@@ -98,27 +98,27 @@ Note also that timers and effects count as separate settings. For another extrem
 
     LIFE_SUPPORT_SETTINGS
     {
-    	SupplyTime = 324000					//How many seconds before Kerbals are affected by no supplies
-    	ECTime = 324000						//How many seconds before Kerbals are affected by no EC
-    	EVATime = 21600						//How many seconds before ill effects on EVA
-    	ECAmount = 0.01						//EC per Kerbal per second						
-    	SupplyAmount = 0.0005				//Supplies consumed per Kerbal per second
-    	WasteAmount = 0.0005				//Mulch produced per Kerbal per second
-    	NoSupplyEffect = 1					//Effect if a Kerbal has no supplies
-    	NoSupplyEffectVets = 1				//Effect if a Kerbal is a vet and has no supplies
-    	NoECEffect = 1						//Effect if a Kerbal has no EC
-    	NoECEffectVets = 1					//Effect if a Kerbal is a vet and has no EC
-    	EVAEffect = 1						//Effect if a Kerbal exceeds EVA time		
-    	EVAEffectVets = 1					//Effect if a Kerbal is a vet and exceeds EVA time
-    	NoHomeEffect = 1					//Effect if a Kerbal becomes homesick
-    	NoHomeEffectVets = 1				//Effect if a Kerbal is a vet and becomes homesick
-    	HabMultiplier = 1					//Bonus to hab values (1 = default = 100% of the part's rated value)
-    	HomeWorldAltitude = 25000			//Altitude on Kerbin that negative effects are removed
-    	BaseHabTime = 0.25					//How long can 1 crew capacity support 1 Kerbal, expressed in Kerbal Months
+    	SupplyTime = 324000			//How many seconds before Kerbals are affected by no supplies
+    	ECTime = 324000				//How many seconds before Kerbals are affected by no EC
+    	EVATime = 21600				//How many seconds before ill effects on EVA
+    	ECAmount = 0.01				//EC per Kerbal per second						
+    	SupplyAmount = 0.0005			//Supplies consumed per Kerbal per second
+    	WasteAmount = 0.0005			//Mulch produced per Kerbal per second
+    	NoSupplyEffect = 1			//Effect if a Kerbal has no supplies
+    	NoSupplyEffectVets = 1			//Effect if a Kerbal is a vet and has no supplies
+    	NoECEffect = 1				//Effect if a Kerbal has no EC
+    	NoECEffectVets = 1			//Effect if a Kerbal is a vet and has no EC
+    	EVAEffect = 1				//Effect if a Kerbal exceeds EVA time		
+    	EVAEffectVets = 1			//Effect if a Kerbal is a vet and exceeds EVA time
+    	NoHomeEffect = 1			//Effect if a Kerbal becomes homesick
+    	NoHomeEffectVets = 1			//Effect if a Kerbal is a vet and becomes homesick
+    	HabMultiplier = 1			//Bonus to hab values (1 = default = 100% of the part's rated value)
+    	HomeWorldAltitude = 25000		//Altitude on Kerbin that negative effects are removed
+    	BaseHabTime = 0.25			//How long can 1 crew capacity support 1 Kerbal, expressed in Kerbal Months
     	ReplacementPartAmount = 0.000001	//How fast life support equipment and habs 'wears out'
-    	HabRange = 150						//How close we need to be to use other vessel's habitation modules and recyclers.
-    	EnableRecyclers = true				//Use resource recyclers?  Not the same as resource converteres like greenhouses!
-    	VetNames = Jebediah,Valentina,Bill,Bob	
+    	HabRange = 150				//How close we need to be to use other vessel's habitation modules and recyclers.
+    	EnableRecyclers = true			//Use resource recyclers?  Not the same as resource converteres like greenhouses!
+    	VetNames = 	
     }
 
     //  SIDE EFFECTS:
