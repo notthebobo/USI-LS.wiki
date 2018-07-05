@@ -9,7 +9,7 @@ The other resources involved in using :green_apple:`Supplies` are:
 
 Kerbals consume :green_apple:`Supplies` and convert them directly to :poop:`Mulch` while using :zap:`ElectricCharge`.
 
-|A single Kerbal                   | Per Hour| Per Second |
+|A single Kerbal ...               | Per Hour| Per Second |
 |:---------------------------------|--------:|:----------:|
 | Consumes :green_apple:`Supplies` | 1.8     | 0.0005     |
 | Producing :poop:`Mulch`          | 1.8     | 0.0005     |
@@ -31,20 +31,25 @@ Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They wi
 15,000   | 1,388.9     |
 
 # <a name="ls-parts">USI-LS Parts for :green_apple:`Supplies`
-Parts for :green_apple:`Supplies` fall into x categories:
+Parts for :green_apple:`Supplies` fall into two categories:
 * [Storage](#storage)
 * [Recyclers and Converters](#recyclers-and-converters)
 
 ## Storage
-* Life Support MiniPak (Supplies): 100 `Supplies`, surface mount
-* Life Support MiniPak (Fertilizer): 100 `Fertilizer`, surface mount
-* Life Support MiniPak (Mulch): 100 `Mulch`, surface mount
-* Life Support Tank (1.25): 500 `Supplies`, 10 `Mulch`, inline mount
-* Life Support Tank (2.5): 4,500 `Supplies`, 150 `Mulch`, inline mount
-* Life Support Tank (3.75): 15,000 `Supplies`, 300 `Mulch`, inline mount
-* Fertilizer Tank (1.25): 500 `Fertilizer`, inline mount
-* Fertilizer Tank (2.5): 4,500 `Fertilizer`, inline mount
-* Fertilizer Tank (3.75): 15,000 `Fertilizer`, inline mount
+
+:green_apple:`Supplies`are carried in USI-LS containers. They can be added to your vessel at launch, or attached later using the Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/) and Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/) mods.
+
+Part Name | Quantity & Resource | Attachment |
+:---------|:------------------:-|:-----------|
+Life Support MiniPak (Supplies)   |    100 :green-apple:`Supplies` | surface mount |
+Life Support MiniPak (Fertilizer) |    100 :seedling:`Fertilizer`  | surface mount |
+Life Support MiniPak (Mulch)      |    100 :poop:`Mulch`           | surface mount |
+Life Support Tank (1.25)          |    500 :green-apple:`Supplies`,  10 :poop:`Mulch` | inline mount |
+Life Support Tank (2.5)           |  4,500 :green-apple:`Supplies`, 150 :poop:`Mulch` | inline mount |
+Life Support Tank (3.75)          | 15,000 :green-apple:`Supplies`, 300 :poop:`Mulch` | inline mount |
+Fertilizer Tank (1.25)            |    500 :seedling:`Fertilizer`  | inline mount |
+Fertilizer Tank (2.5)             |  4,500 :seedling:`Fertilizer`  | inline mount |
+Fertilizer Tank (3.75)            | 15,000 :seedling:`Fertilizer`  | inline mount |
 
 ## Recyclers and Converters
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge` and `Fertilizer`
