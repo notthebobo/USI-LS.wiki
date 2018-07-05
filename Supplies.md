@@ -62,15 +62,10 @@ Fertilizer Tank (2.5)             |        |     |  4,500 | inline mount |
 Fertilizer Tank (3.75)            |        |     | 15,000 | inline mount |
 
 ## Recyclers and Converters
-* Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge` and `Fertilizer`
-* Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
 
+To extend your :green_apple:`Supplies`, you can use two types of modules: ***Converters*** and ***Recyclers***.
 
-### Supply Recyclers, Converters, and ISRU
-
-To extend the value of your `Supplies`, you can use two types of modules: ***Recyclers*** and ***Converters***.
-
-Converters create new `Supplies` from `Fertilizer` and `Mulch`. Recyclers reduce the per-second consumption of `Supplies` by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of `Supplies` by the efficiency value for up-to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume `Supplies` at the regular value. ISRU (In Situ Resource Utilization) is the process of using resources found on other celestial bodies to extend life support. USI-LS allows you to use the stock Convert-O-Tron 125 to convert stock `Ore` to `Fertilizer`. Though this is inefficient, it can allow you to create new Fertilizer, decreasing or eliminating the need for resupply. 
+Converters create new :green_apple:`Supplies` in a process that uses :seedling:`Fertilizer` and :poop:`Mulch`. Recyclers, on the other hand, reduce the per-second consumption of :green_apple:`Supplies` by Kerbals, extending the existing supply.  Recyclers are listed in 'Efficiency' and 'Capacity' values, meaning they will reduce the consumption of :green_apple:`Supplies` by the efficiency value for up-to the capacity number of Kerbals. Kerbals beyond the capacity value are not effected and consume :green_apple:`Supplies` at the regular value. ISRU (In Situ Resource Utilization) is the process of using resources found on other celestial bodies to extend life support. USI-LS allows you to use the stock Convert-O-Tron 125 to convert stock :dirt:`Ore` to :seedling:`Fertilizer`. Though this is inefficient, it can allow you to create new :seedling:`Fertilizer`, decreasing or eliminating the need for resupply. 
 
 USI-LS uses three converters, two recyclers, and one ISRU from a combination of USI-LS and stock game parts. Additional recyclers, producers, and ISRUs are available if [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) is installed. 
 
