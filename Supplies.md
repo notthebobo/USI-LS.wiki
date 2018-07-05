@@ -2,7 +2,7 @@ _Updated for v0.9.0.0_
 
 This page has the following sections:
 * [Overview](#overview) 
-* [Parts](#ls-parts) 
+* [Parts](#parts) 
 
 # Overview
 
@@ -38,8 +38,10 @@ Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They wi
 4,500    | 416.7       |
 15,000   | 1,388.9     |
 
-# <a name="ls-parts">USI-LS Parts for :green_apple:`Supplies`
+# Parts
+
 Parts for :green_apple:`Supplies` fall into two categories:
+
 * [Storage](#storage)
 * [Recyclers and Converters](#recyclers-and-converters)
 
