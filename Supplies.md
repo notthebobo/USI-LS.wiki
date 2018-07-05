@@ -2,20 +2,20 @@ _Updated for v0.9.0.0_
 
 :green_apple:`Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.), are carried in USI-LS containers. They can be added to your vessel at launch. New :green_apple:`Supplies` can also be created by farming. A single Kerbal consumes .0005 :green_apple:`Supplies` per second, which is 1.8 :green_apple:`Supplies` per hour, or 10.8 :green_apple:`Supplies` per Kerbin-day. 
 
-The other resources involved in using Supplies are:
+The other resources involved in using :green_apple:`Supplies` are:
 * :zap:`ElectricCharge`, a stock game resource
 * :poop:`Mulch`, a byproduct of :green_apple:`Supplies` consumption. Excess :poop:`Mulch` is thrown overboard (destroyed) if you do not have a container to hold it
-* `Fertilizer`, used to produce more `Supplies` when combined with `Mulch`.
+* :seedling:`Fertilizer`, used to produce more :green_apple:`Supplies` when combined with :poop:`Mulch`.
 
-`ElectricCharge` is part of the stock game, produced by solar panels, batteries, etc.  Kerbals require 0.01 `ElectricCharge` per second which can be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 `ElectricCharge` per second, a single Kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that kerbals only consume `ElectricCharge` when they have `Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
+:zap:`ElectricCharge` is part of the stock game, produced by solar panels, batteries, etc.  Kerbals require 0.01 :zap:`ElectricCharge` per second which can be the major life support limitation in the early game, particularly before solar panels are available. At 0.01 :zap:`ElectricCharge` per second, a single Kerbal will exhaust a [Z-100 Battery Pack](http://wiki.kerbalspaceprogram.com/wiki/Z-100_Rechargeable_Battery_Pack) in about 2.8 hours. Note that Kerbals only consume :zap:`ElectricCharge` when they have :green_apple:`Supplies` available to eat. (They need the electricity to operate their coffee makers, bagel toasters, microwave ovens, and refrigerators.)
 
-Kerbals consume `Supplies` and convert them directly to `Mulch`:
+Kerbals consume :green_apple:`Supplies` and convert them directly to :poop:`Mulch`:
 
-|  | Supplies Consumed             | Mulch Produced               |
-|----------------|-------------------------------|------------------------------|
-|A single Kerbal | 1.8/hr (.0005 per second)     | 1.8/hr (.0005 per second)    |
+|                | :green_apple:`Supplies` Consumed | :poop:`Mulch` Produced     |
+|:---------------|:--------------------------------:|:--------------------------:|
+|A single Kerbal | 1.8/hr (.0005 per second)        | 1.8/hr (.0005 per second)  |
 
-Kerbals can go 90 hours without `Supplies` without incident. After 90 hours, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided `Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of `Supplies` can be configured: See the [[configuration]] page for details. 
+Kerbals can go 90 hours without :green_apple:`Supplies` without incident. After 90 hours, bad things happen. In the default install, they become tourists - they will stop working, will not EVA and they will not command the ship. This is sometimes referred to as 'being grouchy' or 'striking'. Once provided :green_apple:`Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits). This and the penalties for running out of :green_apple:`Supplies` can be configured: See the [[configuration]] page for details. 
 
 Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases on Kerbin and low-flying atmospheric craft on Kerbin. 
 
