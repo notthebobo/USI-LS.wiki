@@ -54,12 +54,12 @@ _Note the following was last updated for v0.9.0.0_
 
 Under these default settings:
 
-* A Kerbal consumes 10.8 `Supplies` per Kerbin-day (at a rate of .0005 per second) and produces the same amount of `Mulch`.
-* Kerbals can last 15 days without `Supplies`.
+* A Kerbal consumes 10.8 :green_apple:`Supplies` per Kerbin-day (at a rate of .0005 per second) and produces the same amount of :poop:`Mulch`.
+* Kerbals can last 15 days without :green_apple:`Supplies`.
 * Kerbals can only EVA for 1 Kerbin-day (six hours, or 21,600 seconds).
-* 'Vets' (by default, Jebediah, Valentina, Bill, and Bob) and regular Kerbals all will turn into Tourists after 15 days without `Supplies`, but they will not get homesick.
-* If Kerbals are below 25 km on Kerbin, they will not become Tourists even if they do run out of `Supplies`. (They will still _consume_ `Supplies` that are available, however.)
-* Habs and Life Support equipment do not wear out and so never need new 'ReplacementParts'.
+* 'Vets' (by default, Jebediah, Valentina, Bill, and Bob) and regular Kerbals all will turn into Tourists after 15 days without :green_apple:`Supplies`, but they will not get homesick.
+* If Kerbals are below 25 km on Kerbin, they will not become Tourists even if they do run out of `Supplies`. (They will still _consume_ :green_apple:`Supplies` that are available, however.)
+* Habs and Life Support equipment do not wear out and so never need new `ReplacementParts`.
 
 ## Common Configuration Changes
 
