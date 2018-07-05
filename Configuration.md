@@ -38,11 +38,11 @@ The Life Support Setup dialog is opened by clicking the USI icon in the bottom r
 
 All the settings discussed in the Configuration Files section below can be changed from this dialog.  This image shows the default settings when only USI-LS is installed.
 
-![](https://imgur.com/7SUgefJ) 
+![](https://imgur.com/7SUgefJ.png) 
 
 This image shows the default settings if MKS is also installed.
 
-![](https://imgur.com/M50xTer)
+![](https://imgur.com/M50xTer.png)
 
 ## Configuration Files
 
