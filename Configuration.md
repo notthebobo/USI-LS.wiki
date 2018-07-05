@@ -46,17 +46,17 @@ This image shows the default settings if MKS is also installed.
 
 ## Configuration Files
 
-The Settings.cfg file which control USI-LS's settings. 
+The Settings.cfg file control USI-LS's settings.
 
 If you also use the [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki) mod, there will be a similar file named USI-LS.cfg. When the settings in two configuration files conflict with one another, USI-LS automatically chooses the harshest combination of settings.  For an extreme example, if there are two configuration files, one where :house:`Habitation` is disabled but running out of :green_apple:`Supplies` will kill a Kerbal, and another where :green_apple:`Supplies` are disabled but running out of :house:`Habitation` is deadly, USI-LS will put them together to make both deadly.
 
 Note also that timers and effects count as separate settings. For another extreme example, a configuration that has no ill effects for Kerbals who run out of :green_apple:`Supplies` but has set "SupplyTime" to zero will make running out of :green_apple:`Supplies` very harsh indeed when loaded along with any configuration that has "NoSupplyEffect" enabled.
 
-## Config File Locations
+### Config File Locations
 * \GameData\UmbraSpaceIndustries\LifeSupport\Settings.cfg
 * \GameData\UmbraSpaceIndustries\MKS\USI-LS.cfg
 
-## Example Life Support Config File
+### Example Life Support Config File
 
     LIFE_SUPPORT_SETTINGS
     {
@@ -94,20 +94,7 @@ Note also that timers and effects count as separate settings. For another extrem
     //  4 = M.I.A. (will eventually respawn)
     //  5 = K.I.A.
 
-
-## Common Configuration Changes
-
-### Making your Orange Shirts (Veterans) immune to the dangers of Life Support
-
-Set NoSupplyEffectVets, EVAEffectVets and NoHomeEffectVets to 0.
-
-Note: If your Veteran has already been affected by any of these conditions, switching the configuration to 0 will not return your Veteran to their normal selves.  You will either need to recover, feed, or pamper them back to happiness or you will need to hack your save file to restore their profession.
-
-### Enabling Habitation
-
-`Habitation` is disabled by default; there are no downsides to being homesick and tired of the vessel your kerbal is in.  To change this, set NoHomeEffect and NoHomeEffectVets to any value from 1 through 5, depending on the desired difficulty.
-
-## Example UKS Life Support Config File
+### Example UKS Life Support Config File
 
     LIFE_SUPPORT_SETTINGS
     {
@@ -142,4 +129,18 @@ Note: If your Veteran has already been affected by any of these conditions, swit
     //  3 = Instantly 'wander' back to the KSC - don't ask us how!
     //  4 = M.I.A. (will eventually respawn)
     //  5 = K.I.A.
+
+
+
+# Common Configuration Changes
+
+## Making your Orange Shirts (Veterans) immune to the dangers of Life Support
+
+Set NoSupplyEffectVets, EVAEffectVets and NoHomeEffectVets to 0.
+
+Note: If your Veteran has already been affected by any of these conditions, switching the configuration to 0 will not return your Veteran to their normal selves.  You will either need to recover, feed, or pamper them back to happiness or you will need to hack your save file to restore their profession.
+
+## Enabling Habitation
+
+`Habitation` is disabled by default; there are no downsides to being homesick and tired of the vessel your kerbal is in.  To change this, set NoHomeEffect and NoHomeEffectVets to any value from 1 through 5, depending on the desired difficulty.
 
