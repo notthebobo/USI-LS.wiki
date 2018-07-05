@@ -4,13 +4,13 @@ This page has the following sections:
 
 * [Default Settings](#default-settings)
 * [Changing settings](#changing-settings)
-  * [Life Support Setup](#life-support-setup)
+  * [Life Support Setup Dialog](#life-support-setup-dialog)
   * [Configuration Files](#configuration-files)
 * [Common Configuration Changes](#common-configuration-changes)
 
 # Default Settings
 
-Under these default settings:
+Under the USI-LS default settings:
 
 * A Kerbal consumes 10.8 :green_apple:`Supplies` per Kerbin-day (at a rate of .0005 per second) and produces the same amount of :poop:`Mulch`.
 * Kerbals can last 15 days without :green_apple:`Supplies`.
@@ -19,33 +19,38 @@ Under these default settings:
 * If Kerbals are below 25 km on Kerbin, they will not become Tourists even if they do run out of `Supplies`. (They will still _consume_ :green_apple:`Supplies` that are available, however.)
 * Habs and Life Support equipment do not wear out and so never need new ReplacementParts (:gear:`Machinery`).
 
-The main two differences between default UKS and default USI-LS are that `Habitation` and 'Wear' are activated in UKS:
+If you also install the [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki) mod, note that the default settings are slightly harsher than USI-LS alone; prepare for this by recalling all un-supplied or under-supplied Kerbals before making the change if you choose to add MKS (or any harsher LS configuration) to an existing save.
 
-* The default penalty for running out of `Habitation` is that Kerbals will become Tourists.
-* Wear refers to the slow degradation of Life Support parts over extended use (eventually, one needs to unclog the filters).  With default settings, life support equipment will require `ReplacementParts` at a rate of approximately one every 46 days.
+Of particular note,
+
+* The default penalty for running out of :house:`Habitation` is that Kerbals will become Tourists.
+* Wear refers to the slow degradation of Life Support parts over extended use (eventually, one needs to unclog the filters).  With default settings, life support equipment will require replacement parts (i.e., :gear:`Machinery`) at a rate of approximately one every 46 days, as defined by the "Wear Amount" setting.
 
 # Changing Settings
 
-USI-LS configuration can be changed within the game using the [Life Support Setup](#life-support-setup) window or manually by changing the [configuration files](#configuration-files).
+The USI-LS configuration settings can be changed within the game using the [Life Support Setup dialog](#life-support-setup-dialog) or manually by changing the [configuration files](#configuration-files).
 
-## Life Support Setup
+## Life Support Setup Dialog
+
 The Life Support Setup dialog is opened by clicking the USI icon in the bottom right of the Space Center view. It looks like a green cube.
 
 ![](https://i.imgur.com/9WgnuXw.png)
 
-All the settings discussed in the Configuration Files section below can be changed from this dialog.
+All the settings discussed in the Configuration Files section below can be changed from this dialog.  This image shows the default settings when only USI-LS is installed.
 
-![](https://i.imgur.com/M50xTer.png)
+![](https://imgur.com/7SUgefJ)
 
-# Configuration Files
+This image shows the default settings if MKS is also installed.
 
-There are two configuration files which control USI's settings, one for USI-LS and one for [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki). If you have both USI-LS and the full MKS installed, then you will have two configuration files.
+![](https://imgur.com/M50xTer)
 
-When the settings in two configuration files conflict with one another, USI-LS automatically chooses the harshest combination of settings.  For an extreme example, if there are two configuration files, one where :house:`Habitation` is disabled but running out of :green_apple:`Supplies` will kill a Kerbal, and another where :green_apple:`Supplies` are disabled but running out of :house:`Habitation` is deadly, USI-LS will put them together to make both deadly.
+## Configuration Files
+
+The Settings.cfg file which control USI-LS's settings. 
+
+If you also use the [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki) mod, there will be a similar file named USI-LS.cfg. When the settings in two configuration files conflict with one another, USI-LS automatically chooses the harshest combination of settings.  For an extreme example, if there are two configuration files, one where :house:`Habitation` is disabled but running out of :green_apple:`Supplies` will kill a Kerbal, and another where :green_apple:`Supplies` are disabled but running out of :house:`Habitation` is deadly, USI-LS will put them together to make both deadly.
 
 Note also that timers and effects count as separate settings. For another extreme example, a configuration that has no ill effects for Kerbals who run out of :green_apple:`Supplies` but has set "SupplyTime" to zero will make running out of :green_apple:`Supplies` very harsh indeed when loaded along with any configuration that has "NoSupplyEffect" enabled.
-
-Default settings in MKS are slightly harsher than USI-LS alone; prepare for this by recalling all un-supplied or under-supplied Kerbals before making the change if you choose to add MKS (or any harsher LS configuration) to an existing save.
 
 ## Config File Locations
 * \GameData\UmbraSpaceIndustries\LifeSupport\Settings.cfg
