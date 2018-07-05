@@ -16,5 +16,7 @@ The :green-apple:`Supplies` timer has a 'grace period'. This is bonus time _afte
 There are two :house:`Habitation` timers: one for the current vessel your Kerbal is crewing, and one for the total amount of time the Kerbal can be away from Kerbin (in other words, on a mission). More detailed information can be found on the [[Habitation]] page.
 
 # **Still To Do** 
+
 **touch on recyclers and converters** 
+
 **Mention Sample pages ad FAQ** 
