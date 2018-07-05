@@ -7,7 +7,7 @@ Configuration options are detailed on the [[configuration]] page. It is recommen
 
 # Life Support Resources
 
-Kerbals need two resources to stay alive and happy: **[[Supplies]]** and **[[Habitation]**.
+Kerbals need two resources to stay alive and happy: **[[Supplies]]** and **[[Habitation]]**.
 
 :green_apple:`Supplies` are the abstraction of everything you consume to live: oxygen, water, food, etc. :house:`Habitation` is space to live, work, sleep and move around. USI-LS keeps a timer for each Kerbal for these resources. If any counter runs out, bad things happen to your Kerbal. In the default install, your Kerbal will become a Tourist; he or she won't be able to do anything until the situation is corrected.
 
