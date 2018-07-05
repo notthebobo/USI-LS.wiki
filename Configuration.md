@@ -39,8 +39,8 @@ _Note the following was last updated for v0.9.0.0_
     	HabRange = 150				//How close we need to be to use other vessel's habitation modules and recyclers.
     	EnableRecyclers = true		//Use resource recyclers?  Not the same as resource converteres like greenhouses!
     	VetNames = Jebediah,Valentina,Bill,Bob	
-	ScoutHabTime = 9180000
-	PermaHabTime = 459000000
+    	ScoutHabTime = 9180000	
+    	PermaHabTime = 459000000	
     }
 
     //  SIDE EFFECTS:
