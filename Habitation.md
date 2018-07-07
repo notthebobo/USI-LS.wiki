@@ -27,7 +27,7 @@ In addition, some parts provide bonus `Kerbal-Months`.  For example, the stock [
 
 Finally, special modules can provide `Habitation` multipliers. The only stock module which provides a `Habitation` multiplier is the [PPD-12 Cupola](https://wiki.kerbalspaceprogram.com/wiki/PPD-12_Cupola_Module). Kerbals get less cranky if they have huge windows to view the awesomeness of space. Every vessel has a base `Habitation` multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final `Habitation` multiplier. 
 
-The `Kerbal-Months` provided by your habitat space is calculated by adding the number of seats and any bonus `Kerbal-Months`, then multiplying that sum by the vessel's total `Habitation` multiplier value. For example, the PPD-12 Cupola has a `Habitation` multiplier of 1.76. If a vessel has two Cupolae, its final `Habitation` multiplier  is 1 + (1.76 * 2) = 1 + 3.52 = 4.52.  
+The `Kerbal-Months` provided by your habitat space is calculated by adding the number of seats and any bonus `Kerbal-Months`, then multiplying that sum by the vessel's total `Habitation` multiplier value. For example, the PPD-12 Cupola has a `Habitation` multiplier of 1.76. If a vessel has two Cupolas, its final `Habitation` multiplier  is 1 + (1.76 * 2) = 1 + 3.52 = 4.52.  
 
 | Description| Value |
 |:--|--:|
@@ -36,7 +36,7 @@ The `Kerbal-Months` provided by your habitat space is calculated by adding the n
 | + Cupula 2 multipler | 1.76 | 
 | Equals | 4.52 | 
 
-Note the power of `Habitation` multipliers. If a vessel provides a base `Habitation` of 100 `Kerbal-Months`, the `Habitation` multiplier increases the ship's total `Habitation` to 452 `Kerbal-Months`.
+Note the power of `Habitation` multipliers. If a vessel had four PPD-10 Hitchhikers, it would have 4*25 = 100 `Kerbal-Months` of `Habitation`.  Adding two Cupolas adds 2 `Kerbal-Months', but also multiplies *all* the `Kerbal-Months' by increases the ship's total `Habitation` to (100 + 2) * 4.52 = 452 `Kerbal-Months`.
 
 Please note that all Modules that provide extra `Habitation` time or a `Habitation` multipliers will need to be activated through the right click menu once you have launched the craft.
 
@@ -44,6 +44,16 @@ Please note that all Modules that provide extra `Habitation` time or a `Habitati
 
 A crew member launches from KSC in a small rocket with a single pod. They initially have a Current Vessel max value of 30 days and a Home max value of 30 days. Each day they spend on that small rocket will be counted against both counters.  
 
-He docks after 2 days on to a station with 1 Hitchhiker Can and 1 PPD-12 Cupola. The base has a total of 45.54 Kerbal-Months of `Habitation`: 1 Hitchhiker = 12.5 + 4 seats = 16.5, multiplied by 2.76 (base 1, plus 1.76 for Cupola). Our single Kerbal can spend 1366 days on this station; the the _max_ value for both Current Vessel and Home counters will be increased to 1366. The Current Vessel count for the current vessel will be reset to zero and start counting anew, however the count for Home will remain at 2 days and continue to increment. 
+He docks after 2 days on to a station with 1 PPD-10 Hitchhiker and 1 PPD-12 Cupola. The base has a total of 68.9 Kerbal-Months (kmo) of `Habitation`: 
 
-If the crew member then transfers to a small Mun Lander (with a `Habitation` value of 45) after being aboard the station for 10 days, then the Current Vessel Max will drop to 45 days, the count for the current vessel will drop to 0, but the Total Time counter will be at 12 days and continue to increase with the max remaining that of the largest vessel they've visited (the 1366 from the station).
+  25 (4 seats + 21 bonus) kmo for the PPD-10 
++ 1 kmo for the PPD-12 
+= 26 kmo for the seats 
+
+PPD-12 has a multiplier of 1.65 so total multiplier = 1 (base vessel) + 1.65 (PPD-12) = 2.65 multiplier
+
+Total kmo is 26 kmo * 2.65 = 68.9 kmo
+
+Our single Kerbal can spend 2,067 days on this station; the the _max_ value for both Current Vessel and Home counters will be increased to 2.067. The Current Vessel count for the current vessel will be reset to zero and start counting anew, however the count for Home will remain at 2 days and continue to increment. 
+
+If the crew member then transfers to a small Mun Lander (with a `Habitation` value of 45) after being aboard the station for 10 days, then the Current Vessel Max will drop to 45 days, the count for the current vessel will drop to 0, but the Total Time counter will be at 12 days and continue to increase with the max remaining that of the largest vessel they've visited (the 2,067 from the station).
