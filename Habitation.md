@@ -3,7 +3,9 @@ _Updated for v0.9.0.0_
 This page has three sections:
 * [What is Habitation?](#what-is-habitation) 
 * [Habitation Values](#habitation-values) 
-* [Habitation Examples](#habitation-examples) 
+* [Habitation Examples](#habitation-example) 
+
+# What is Habitation?
 
 Kerbals need a certain amount of living space to stay happy, which is called `Habitation`. Even if a Kerbal has all the requirements to live off Kerbin, it's still not Home. In order to prevent them from getting homesick, you can station them (even briefly) in a well-built vessel designed for `Habitation`, and/or move them to a different vessel. A Kerbal will count down its time in a single vessel against that vessel's `Habitation` rating, but this is reset each time it transfers to a different vessel - even if just stretching their legs in the rover and returning! A Kerbal will also count down how long until they get homesick. If they are away longer than the BEST `Habitation` rating they've ever seen, they will become homesick. This value never resets until they return to Kerbin. 
 
