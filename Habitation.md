@@ -3,7 +3,7 @@ _Updated for v0.9.0.0_
 This page has three sections:
 * [What is Habitation?](#what-is-habitation) 
 * [Habitation Values](#habitation-values) 
-* [Habitation Examples](#habitation-example) 
+* [Habitation Example](#habitation-example) 
 
 # What is Habitation?
 
