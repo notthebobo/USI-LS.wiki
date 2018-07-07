@@ -15,11 +15,11 @@ The other resources involved in using :green_apple:`Supplies` are:
 
 Kerbals consume :green_apple:`Supplies` and convert them directly to :poop:`Mulch` while using :zap:`ElectricCharge`.
 
-|A single Kerbal ...               | Per Hour| Per Second |
-|:---------------------------------|--------:|:----------:|
-| Consumes :green_apple:`Supplies` | 1.8     | 0.0005     |
-| Producing :poop:`Mulch`          | 1.8     | 0.0005     |
-| Using :zap:`ElectricCharge`      | 36.0    | 0.0100     |
+|A single Kerbal ...               | Per Second | Per Hour| Per Kerbal Day | 
+|:---------------------------------|:----------:|--------:|---------------:| 
+| Consumes :green_apple:`Supplies` | 0.0005     | 1.8     |           10.8 | 
+| Producing :poop:`Mulch`          | 0.0005     | 1.8     |           10.8 | 
+| Using :zap:`ElectricCharge`      | 0.0100     | 36.0    |          216.0 |
 
 A single Kerbal consumes 0.0005 :green_apple:`Supplies` per second, which is 1.8 :green_apple:`Supplies` per hour, or 10.8 :green_apple:`Supplies` per Kerbin-day, producing the same amount of :poop:`Mulch`.
 
