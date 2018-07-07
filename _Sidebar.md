@@ -1,4 +1,0 @@
-* [[ Configuration]] 
-* [[Supplies]] 
-* [[Habitation]]
-* [[FAQ]]
