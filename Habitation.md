@@ -21,13 +21,24 @@ The `Habitation` value is tracked as two values:
 
 `Habitation` is calculated in `Kerbal-Months`. A part with 1 `Kerbal-Month` will rather obviously support a single kerbal for one month, or 30 days. Please note this is for _Kerbin_ days.  You can also think of one `Kerbal-Month` as 180 hours. 
 
-Every part that can hold crew will provide one `Kerbal-Month` per seat, so a Mk1 Command Pod provides 1 `Kerbal-Month`, while a Mk1-2 Command Pod provides 3 `Kerbal-Months`. In addition, the stock Hitchhiker Can provides a bonus 12.5 `Kerbal-Months`  (in addition to the 4 kerbal-months provided by its 4 seats) and is excellent for building bases. If you use [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki), other parts provide bonus `Habitation`.
+Every part that can hold crew will provide one `Kerbal-Month` per seat, so a [Mk1 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1_Command_Pod) provides 1 `Kerbal-Month`, while a [Mk1-3 Command Pod](https://wiki.kerbalspaceprogram.com/wiki/Mk1-3_Command_Pod) provides 3 `Kerbal-Months`. 
 
-Finally, special modules can provide Habitation multipliers. The only stock module which provides a 'Habitation multiplier' is the PPD-12 Cupola. Kerbals get less cranky if they can use huge windows to view the awesomeness of space.
+In addition, some parts provide bonus `Kerbal-Months`.  For example, the stock [PPD-10 Hitchhiker Storage Container](https://wiki.kerbalspaceprogram.com/wiki/PPD-10_Hitchhiker_Storage_Container) provides a bonus 21 `Kerbal-Months`  (in addition to the 4 kerbal-months provided by its 4 seats) and is excellent for building bases. If you use [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki), other parts provide bonus `Habitation`.
 
-The Kerbal-Months provided by your habitat space is multiplied by the vessel's total Hab Multiplier value. Every vessel has a base Hab Multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final Hab Multiplier. For example, a Cupola has a Hab Multiplier of 1.76. If a vessel has two Cupolae, its final Hab Multiplier is 1 + (1.76 * 2) = 4.52. If the vessel provides a base `Habitation` of 100 kerbal-months, the Hab Multiplier increases the ship's total `Habitation` to 452 kerbal-months.
+Finally, special modules can provide `Habitation` multipliers. The only stock module which provides a `Habitation` multiplier is the [PPD-12 Cupola](https://wiki.kerbalspaceprogram.com/wiki/PPD-12_Cupola_Module). Kerbals get less cranky if they have huge windows to view the awesomeness of space. Every vessel has a base `Habitation` multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final `Habitation` multiplier. 
 
-Please note that all Modules that provide extra Habitation Time or a Habitation Multiplier will need to be activated through the right click menu once you have launched the craft.
+The `Kerbal-Months` provided by your habitat space is calculated by adding the number of seats and any bonus `Kerbal-Months`, then multiplying that sum by the vessel's total `Habitation` multiplier value. For example, the PPD-12 Cupola has a `Habitation` multiplier of 1.76. If a vessel has two Cupolae, its final `Habitation` multiplier  is 1 + (1.76 * 2) = 1 + 3.52 = 4.52.  
+
+| Description| Value |
+|:--|--:|
+| Base Vessel multiplier | 1.00 | 
+| + Cupula 1 multipler | 1.76 | 
+| + Cupula 2 multipler | 1.76 | 
+| Equals | 4.52 | 
+
+Note the power of `Habitation` multipliers. If a vessel provides a base `Habitation` of 100 `Kerbal-Months`, the `Habitation` multiplier increases the ship's total `Habitation` to 452 `Kerbal-Months`.
+
+Please note that all Modules that provide extra `Habitation` time or a `Habitation` multipliers will need to be activated through the right click menu once you have launched the craft.
 
 # Habitation Example
 
