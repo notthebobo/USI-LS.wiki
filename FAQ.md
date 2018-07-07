@@ -39,6 +39,6 @@ No. USI-LS includes recyclers and converters to extend your `Supplies` and great
 
 Don't install any USI mods via CKAN as it has been known to install mods incorrectly. Install them manually.
 
-### I saw a bunch of other parts for USI-LS like hab modules, space station parts, and other cool stuff.  These aren't included in the install.  Where are they?
+### I saw a bunch of other parts for USI-LS like hab modules and space station parts.  These aren't included in the install.  Where are they?
 
 Most likely they are from one RoverDude's other nods, [MKS](https://forum.kerbalspaceprogram.com/index.php?/topic/154587-13-modular-kolonization-system-mks/) which is intended to work closely with USI-LS.  There are other mods that work with USI-LS.  Check around!
