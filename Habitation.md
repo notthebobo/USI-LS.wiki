@@ -46,11 +46,9 @@ A crew member launches from KSC in a small rocket with a single pod. They initia
 
 He docks after 2 days on to a station with 1 PPD-10 Hitchhiker and 1 PPD-12 Cupola. The base has a total of 68.9 Kerbal-Months (kmo) of `Habitation`: 
 
-  25 (4 seats + 21 bonus) kmo for the PPD-10 
-+ 1 kmo for the PPD-12 
-= 26 kmo for the seats 
+25 (4 seats + 21 bonus) kmo for the PPD-10 + 1 kmo for the PPD-12 = 26 kmo for the seats 
 
-PPD-12 has a multiplier of 1.65 so total multiplier = 1 (base vessel) + 1.65 (PPD-12) = 2.65 multiplier
+The PPD-12 has a multiplier of 1.65 so total multiplier = 1 (base vessel) + 1.65 (PPD-12) = 2.65 multiplier
 
 Total kmo is 26 kmo * 2.65 = 68.9 kmo
 
