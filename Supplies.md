@@ -85,6 +85,6 @@ Convert-O-Tron 125|![](https://wiki.kerbalspaceprogram.com/images/3/33/ISRU_Conv
 
 Recycler|Image|Source|Mass|Efficiency|Crew Capacity |
 :---|:---:|:----|---:|---:|---:|
-Mobile Processing Lab MPL-LG-2|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT5000.png)| Stock|3.50|50%|4 | 
-RT-500 Recycling Module|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT500.png)|USI-LS|0.10|60%|1 | 
+RT-500 Recycling Module | ![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT500.png)|USI-LS|0.10|60%|1 | 
+RT-5000 Recycling Module | ![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT5000.png)| Stock|3.50|50%|4 | 
 
