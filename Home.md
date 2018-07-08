@@ -1,4 +1,4 @@
-_Last updated for USI-LS v0.9.0.0_
+_Last updated for v0.9.0.0_
 # Introduction
 
 USI Life Support (USI-LS) is a simplified life support system for the [Kerbal Space Program](https://www.kerbalspaceprogram.com/) game. It can be used by itself, or together with the [USI Modular Kolonization System (MKS)](https://github.com/UmbraSpaceIndustries/MKS/wiki) mod. USI-LS allows you to simulate your Kerbals needing resources to stay alive, and provides consequences for running out of those resources.
