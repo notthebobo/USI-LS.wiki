@@ -1,6 +1,6 @@
 Frequently asked questions:
 
-### I have a an issue and I need help.
+# I have a an issue and I need help.
 
 Reading the [forum page](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-11-usi-life-support-040-more-bug-fixes/) for USI Life Support may provide some answers.
 
@@ -12,7 +12,7 @@ For best results, follow these steps:
 * If you still have issues or questions, you can post them to the [forum](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-11-usi-life-support-040-more-bug-fixes/). Be clear, concise, and complete in your description of the problem. Include screenshots of the vessel in question, and your GameData folder to verify that you have installed the mod correctly.
 * If you have found a new issue, you will be asked to log a [Github](https://github.com/UmbraSpaceIndustries/USI-LS/issues) issue. This will help RoverDude keep track of what needs to be addressed. Include at least a brief description of the issue and a link to the forum post/discussion.
 
-### 10.8kg of Supplies per day seems like a lot - what's the deal?
+# 10.8kg of Supplies per day seems like a lot - what's the deal?
 
 `Supplies` represent all of the food, oxygen, and water that Kerbals consume. Most of the mass is water - this represents not just drinking water but also water used for hygiene, food preparation, etc. 
 
@@ -31,14 +31,14 @@ For comparison, here's a NASA statement about water use on the ISS:
 
 That calculates to about 1.1 pound an hour, or 0.5kg.  Which is 12kg per day of just water - food, clothing, and everything else in Supplies not included.
 
-### Aren't interplanetary missions nearly impossible now that I have to carry all of these Supplies?
+# Aren't interplanetary missions nearly impossible now that I have to carry all of these Supplies?
 
 No. USI-LS includes recyclers and converters to extend your `Supplies` and greatly reduce the life support mass you have to transport. See the [[Example|Example: Mission to Duna]] page.
 
-### I installed via CKAN and now something is messed up - help!
+# I installed via CKAN and now something is messed up - help!
 
 Don't install any USI mods via CKAN as it has been known to install mods incorrectly. Install them manually.
 
-### I saw a bunch of other parts for USI-LS like hab modules and space station parts.  These aren't included in the install.  Where are they?
+# I saw a bunch of other parts for USI-LS like hab modules and space station parts.  These aren't included in the install.  Where are they?
 
 Most likely they are from one RoverDude's other mods, [MKS](https://forum.kerbalspaceprogram.com/index.php?/topic/154587-13-modular-kolonization-system-mks/) which is intended to work closely with USI-LS.  There are other mods that work with USI-LS.  Check around!
