@@ -2,7 +2,8 @@ _Updated for v0.9.0.0_
 
 This page has the following sections:
 * [Overview](#overview) 
-* [Parts](#parts) 
+* [Storage](#storage) 
+* [Recyclers and Converters](#recyclers-and-converters) 
 
 # Overview
 
@@ -38,14 +39,7 @@ Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They wi
 4,500    | 416.7       |
 15,000   | 1,388.9     |
 
-# Parts
-
-Parts for `Supplies` fall into two categories:
-
-* [Storage](#storage)
-* [Recyclers and Converters](#recyclers-and-converters)
-
-## Storage
+# Storage
 
 `Supplies`are carried in USI-LS containers. They can be added to your vessel at launch, or attached later using the Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/) and Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/) mods.
 
@@ -61,7 +55,7 @@ Fertilizer Tank (1.25)            |            |         |          500 | inline
 Fertilizer Tank (2.5)             |            |         |        4,500 | inline mount  |
 Fertilizer Tank (3.75)            |            |         |       15,000 | inline mount  |
 
-## Recyclers and Converters
+# Recyclers and Converters
 
 To extend your `Supplies`, you can use two types of modules: ***Converters*** and ***Recyclers***.
 
@@ -73,20 +67,22 @@ Recyclers, on the other hand, reduce the per-second consumption of `Supplies` by
 
 USI-LS uses three converters, two recyclers, and one ISRU from a combination of USI-LS and stock game parts. Additional recyclers, producers, and ISRUs are available if [MKS](https://github.com/UmbraSpaceIndustries/MKS/wiki) is installed. 
 
-### `Supplies` Converters
+## `Supplies` Converters 
+
 Converter|Image|Source|Mass|`Mulch` Input (per day)| `Fertilizer` Input (per day)| `Supplies` Output (per day)| `Supplies` to `Fertilizer` Ratio | 
 ---|----|---|---:|---:|---:|---:|---:| 
 Nom-O-Matic 5000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom5000.png)|USI-LS|0.154t|2.592|0.2592|2.8512|11 | 
 Nom-O-Matic 25000|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000.png)|USI-LS|.708t|12.960|1.2960|14.2560|11 | 
 Nom-O-Matic 25000-I|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/Nom25000I.png)|USI-LS|1.52t|25.920|2.5920|28.5120|11 | 
 
-### `Fertilizer` Converter
+## `Fertilizer` Converter
 
 ISRU|Image|Source|Mass|`Ore` Input (per day) | `Fertilizer` Output (per day)| `EleictricCharge` Used (per day) | 
 :---|:---:|:---|----:|:---:|:---:|:---:| 
 Convert-O-Tron 125|![](https://wiki.kerbalspaceprogram.com/images/3/33/ISRU_Converter.png)|Stock|1.25|54,000|54|648,000 | 
 
-### Recyclers
+## Recyclers
+
 Recycler|Image|Source|Mass|Efficiency|Crew Capacity |
 :---|:---:|:----|---:|---:|---:|
 Mobile Processing Lab MPL-LG-2|![](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/Assets/Pages/USI-LS/RT5000.png)| Stock|3.50|50%|4 | 
