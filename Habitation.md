@@ -3,8 +3,8 @@ _Updated for v0.9.0.0_
 This page has three sections:
 * [What is Habitation?](#what-is-habitation) 
 * [Habitation Values](#habitation-values) 
-* [Habitation Parts](#habitation-parts)
 * [Habitation Example](#habitation-example) 
+* [Habitation Parts](#habitation-parts)
 
 # What is Habitation?
 
@@ -41,14 +41,6 @@ Note the power of `Habitation` multipliers. If a vessel had four PPD-10 Hitchhik
 
 Please note that all Modules that provide extra `Habitation` time or a `Habitation` multipliers will need to be activated through the right click menu once you have launched the craft.
 
-# Habitation Parts
-
-Though there are no USI-LS parts that add `Habitation`, there is one (1) part with a multiplier.
-
-Part           | Multiplier | `ElectricCharge` per Second | `ElectricCharge` per Hour | `ElectricCharge` per Kerbin-day |
-:--------------|:----------:|:---------------------------:|:-------------------------:|:-------------------------------:|
-Viewing Cupola |        0.5 | 0.0125                      | 45                        | 270                             |
-
 # Habitation Example
 
 A crew member launches from KSC in a small rocket with a single pod. They initially have a Current Vessel max value of 30 days and a Home max value of 30 days. Each day they spend on that small rocket will be counted against both counters.  
@@ -64,3 +56,12 @@ He docks after 2 days on to a station with 1 PPD-10 Hitchhiker and 1 PPD-12 Cupo
 Our single Kerbal can spend 2,067 days on this station; the the _max_ value for both Current Vessel and Home counters will be increased to 2.067. The Current Vessel count for the current vessel will be reset to zero and start counting anew, however the count for Home will remain at 2 days and continue to increment. 
 
 If the crew member then transfers to a small Mun Lander (with a `Habitation` value of 45) after being aboard the station for 10 days, then the Current Vessel Max will drop to 45 days, the count for the current vessel will drop to 0, but the Total Time counter will be at 12 days and continue to increase with the max remaining that of the largest vessel they've visited (the 2,067 from the station).
+
+# Habitation Parts
+
+Though there are no USI-LS parts that add `Habitation`, there is one (1) part with a multiplier.
+
+Part           | Multiplier | `ElectricCharge` per Second | `ElectricCharge` per Hour | `ElectricCharge` per Kerbin-day |
+:--------------|:----------:|:---------------------------:|:-------------------------:|:-------------------------------:|
+Viewing Cupola |        0.5 | 0.0125                      | 45                        | 270                             |
+
