@@ -43,11 +43,11 @@ Please note that all Modules that provide extra `Habitation` time or a `Habitati
 
 # Habitation Parts
 
-Though there are no USI-LS parts that add `Habitation`, there are x parts that add multipliers.
+Though there are no USI-LS parts that add `Habitation`, there is one (1) part with a multiplier.
 
-Part | Image | Multiplier |
-:----|:------|:----------:|
-Viewing Cupola | 
+Part           | Multiplier | `ElectricCharge` per Second | `ElectricCharge` per Hour | `ElectricCharge` per Kerbin-day |
+:--------------|:----------:|:---------------------------:|:-------------------------:|:-------------------------------:|
+Viewing Cupola |        0.5 | 0.0125                      | 45                        | 270                             |
 
 # Habitation Example
 
