@@ -45,6 +45,10 @@ Please note that all Modules that provide extra `Habitation` time or a `Habitati
 
 Though there are no USI-LS parts that add `Habitation`, there are x parts that add multipliers.
 
+Part | Image | Multiplier |
+:----|:------|:----------:|
+Viewing Cupola | 
+
 # Habitation Example
 
 A crew member launches from KSC in a small rocket with a single pod. They initially have a Current Vessel max value of 30 days and a Home max value of 30 days. Each day they spend on that small rocket will be counted against both counters.  
