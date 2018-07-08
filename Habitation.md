@@ -3,6 +3,7 @@ _Updated for v0.9.0.0_
 This page has three sections:
 * [What is Habitation?](#what-is-habitation) 
 * [Habitation Values](#habitation-values) 
+* [Habitation Parts](#habitation-parts)
 * [Habitation Example](#habitation-example) 
 
 # What is Habitation?
@@ -39,6 +40,10 @@ The `Kerbal-Months` provided by your habitat space is calculated by adding the n
 Note the power of `Habitation` multipliers. If a vessel had four PPD-10 Hitchhikers, it would have 4*25 = 100 `Kerbal-Months` of `Habitation`.  Adding two Cupolas adds 2 `Kerbal-Months', but also multiplies *all* the `Kerbal-Months' by increases the ship's total `Habitation` to (100 + 2) * 4.52 = 452 `Kerbal-Months`.
 
 Please note that all Modules that provide extra `Habitation` time or a `Habitation` multipliers will need to be activated through the right click menu once you have launched the craft.
+
+# Habitation Parts
+
+Though there are no USI-LS parts that add `Habitation`, there are x parts that add multipliers.
 
 # Habitation Example
 
