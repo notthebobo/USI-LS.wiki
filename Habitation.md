@@ -59,7 +59,7 @@ If the crew member then transfers to a small Mun Lander (with a `Habitation` val
 
 # Habitation Parts
 
-Though there are no USI-LS parts that add `Habitation`, there is one (1) part with a multiplier.
+Though there are two (2) USI-LS parts that add `Habitation` and there is one (1) part with a multiplier.
 
 Part           | Multiplier | `ElectricCharge` per Second | `ElectricCharge` per Hour | `ElectricCharge` per Kerbin-day |
 :--------------|:----------:|:---------------------------:|:-------------------------:|:-------------------------------:|
