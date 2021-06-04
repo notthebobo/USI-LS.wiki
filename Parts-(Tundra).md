@@ -269,8 +269,6 @@ There are two types of career modules:
 
 ## MKS Tundra Training Akademy
 
-![Training Akademy](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/akad3.75.png)
-
 >A field training center for training your Kerbonauts.  When training is conducted, attendees will gain experience based on the instructors present, and in their chosen field.  Up to one star when used on Kerbin, two stars while in orbit, and three stars if training takes place landed on another planet or moon.
 
 The Akademy can store `ReplacementParts` internally.
@@ -280,8 +278,6 @@ Part   | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
 ![t40] | 3.75m | 65,000 | 7.5      | 1.7/min | 12       |
 
 ## MKS Tundra Medical Bay
-
-![Medical Bay](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/medbay3.75.png)
 
 >When mishaps befall your Kerbals, or when Kerbals become homesick, simply transfer them into the medical bay, and any scientist on your crew can help them become happy and healthy again.  Only works on Kerbals inside of the module, consumes ColonySupplies.
 
@@ -300,9 +296,7 @@ Power modules produce `ElectricCharge` by converting `EnrichedUranium` into `Dep
 
 ## MKS Tundra Nuclear Fuel Plant
 
-![Nuclear Fuel Plant](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/nuck3.75.png)
-
-> Processing plant for nuclear fuel production and refinement.  The centrifuge processes Uraninite using machines spinning really fast and produces EnrichedUranium.  DepletedFuel can also be reprocessed with USI Breeder technology, coaxing out every bit of EnrichedUranium left in the fuel. Suitible for interplanetary operations, spacecraft, stations, and surface bases (radiators not included.) Centrifuge not suitable for Kerbal entertainment purposes.
+> Processing plant for nuclear fuel production and refinement.  The centrifuge processes Uraninite using machines spinning really fast and produces EnrichedUranium.  DepletedFuel can also be reprocessed with USI Breeder technology, coaxing out every bit of `EnrichedUranium` left in the fuel. Suitable for interplanetary operations, spacecraft, stations, and surface bases (radiators not included.) Centrifuge not suitable for Kerbal entertainment purposes.
 
 Part   | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
 :-----:|------:|-------:|---------:|--------:|:--------:|
