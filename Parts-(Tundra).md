@@ -203,19 +203,13 @@ Habitation modules increase the time a Kerbal can stay away from Kerbin without 
 
 > An expandable module that can be configured as agricultural space or living space.
 
-There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively. They can store some resources internally.
+There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively. They can store `ElectricCharge` and `Machinery` internally.
 
-Size  | Cost  | Mass (T) | Reqd EC | `ElectricCharge` | `Machinery` | `Recyclables` | `Construction`|
------:|------:|:--------:|--------:|:----------------:|:-----------:|:-------------:|:-------------:|
-2.75m | 2,750 | 1.875    | 0.6/min | 100 / 100        | 5 / 100     | 0 / 500       | 0 / 1,000     |
-4.25m | 4,250 | 2.225    | 0.6/min | 100 / 100        | 5 / 500     | 0 / 500       | 0 / 8,000     |
+Part             | Size  | Cost  | Mass (T) | Reqd EC |
+:---------------:|------:|------:|:--------:|--------:|
+![2.5m-habitat]  | 2.75m | 2,750 | 1.875    | 0.6/min |
+![3.75m-habitat] | 4.25m | 4,250 | 2.225    | 0.6/min |
 
-The following resources may be stored in these modules (showing default and maximum values):
-
-Size  |
------:|
-2.75m |
-4.25m |
 
 These modules can only be expanded with a Kerbal on EVA and with the following resources:
 
@@ -465,6 +459,8 @@ Resource           | Default | Max    |
 [minitruss]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/minitruss.png
 [multitruss]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multitruss.png
 [multihub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multihub.png
+[2.5m-habitat]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png
+[3.75m-habitat]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png
 
 [t22]: https://i.imgur.com/zdp92Ox.png
 [t23]: https://i.imgur.com/rVYpEd6.png
