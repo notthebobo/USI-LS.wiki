@@ -198,25 +198,14 @@ Habitation modules increase the time a Kerbal can stay away from Kerbin without 
 
 #### MKS Tundra Expandable Habitats
 
-![Expandable Habitat – Expanded 2.5m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
-![Expandable Habitat – Exponded 3.75m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png)
-
 > An expandable module that can be configured as agricultural space or living space.
 
-There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively. They can store `ElectricCharge` and `Machinery` internally.
+There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively. They can store `ElectricCharge` and `Machinery` internally. These modules can only be expanded with a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
 
-Part             | Size  | Cost  | Mass (T) | Reqd EC |
-:---------------:|------:|------:|:--------:|--------:|
-![2.5m-habitat]  | 2.75m | 2,750 | 1.875    | 0.6/min |
-![3.75m-habitat] | 4.25m | 4,250 | 2.225    | 0.6/min |
-
-
-These modules can only be expanded with a Kerbal on EVA and with the following resources:
-
-Size  | `MaterialKits` | `ElectricCharge` | 
------:|:--------------:|:----------------:|
-2.75m | 1,000          | 100              |
-4.25m | 8,000          | 500              |
+Part             | Size  | Cost  | Mass (T) | Reqd EC | `EC` and `MK` Required to Expand. |
+:---------------:|------:|------:|:--------:|--------:|:-----------:|
+![2.5m-habitat]  | 2.75m | 2,750 | 1.875    | 0.6/min | 100 / 1,000 |
+![3.75m-habitat] | 4.25m | 4,250 | 2.225    | 0.6/min | 500 / 8,000 |
 
 
 ### MKS Tundra Habitation Ring
@@ -225,27 +214,11 @@ Size  | `MaterialKits` | `ElectricCharge` |
 
 >All of the comforts of home in a convenient, expandable package.  Not for use as a bouncy castle.  Can be configured as agricultural space or living space.
 
-Cost  | Mass (T) | 
------:|---------:|
-4,000 | 5.1888   |
+`Construction`, `ElectricCharge`, and `Machinery`  may be stored internally. This module can only be expanded with a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
 
-The following resources may be stored in this module:
-
-Resource           | Default | Max    |
-:------------------|--------:|-------:|
-`Construction`     | 0       | 46,000 |
-`ElectricCharge`   | 100     | 100    |
-`Machinery`        | 500     | 2,500  |
-`Recyclables`      | 0       | 2,500  |
-`ReplacementParts` | 50,750  | 50,750 |
-
-This module can only be expanded with a Kerbal on EVA and with the following resources:
-
-Resource         | Required Amount (T) |
-:----------------|--------------------:|
-`MaterialKits`   | 46,000              |
-`ElectricCharge` | 4,000               |
-
+Part        | Cost  | Mass (T) | `EC` and `MK` Required to Expand. |
+:----------:|------:|---------:|:--------------:|
+![hab-ring] | 4,000 | 5.1888   | 4,000 / 46,000 |
 
 ## Manufacturing
 
@@ -461,6 +434,7 @@ Resource           | Default | Max    |
 [multihub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multihub.png
 [2.5m-habitat]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png
 [3.75m-habitat]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png
+[hab-ring]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHabRingExt.png
 
 [t22]: https://i.imgur.com/zdp92Ox.png
 [t23]: https://i.imgur.com/rVYpEd6.png
