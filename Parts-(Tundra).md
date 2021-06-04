@@ -210,11 +210,9 @@ Part             | Size  | Cost  | Mass (T) | Reqd EC | `EC` and `MK` Required t
 
 ### MKS Tundra Habitation Ring
 
-![Habitation Ring](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHabRingExt.png)
-
 >All of the comforts of home in a convenient, expandable package.  Not for use as a bouncy castle.  Can be configured as agricultural space or living space.
 
-`Construction`, `ElectricCharge`, and `Machinery`  may be stored internally. This module can only be expanded with a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
+`Construction`, `ElectricCharge`, and `Machinery` resources may be stored internally. This module can only be expanded with a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
 
 Part        | Cost  | Mass (T) | `EC` and `MK` Required to Expand. |
 :----------:|------:|---------:|:--------------:|
