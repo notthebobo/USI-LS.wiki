@@ -78,9 +78,11 @@ Part        | Variant | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | `Electr
 
 ### MKS Tundra Trusses
 
-> A tube suitable for connecting various MKS modules.  Attachment styles include 'Ranger' style doughnut connectors, standard 1.25m nodes, and flush mounts suitable for linking trusses together, or attaching to larger surfaces. Note that as of KSP release 1.10, MKS uses the stock welding capabilities to attach items.
+> A tube suitable for connecting various MKS modules.  Attachment styles include 'Ranger' style doughnut connectors, standard 1.25m nodes, and flush mounts suitable for linking trusses together, or attaching to larger surfaces.
 
 Two variants of the truss are provided. The larger MultiTruss has two connection points on each side while the smaller MinTruss has a single attachment point on each side.
+
+Note that as of KSP release 1.10, MKS uses the stock welding capabilities to attach items.
 
 Part          | Variant    | Cost  | Mass (T) |
 :------------:|:-----------|------:|:--------:|
@@ -89,19 +91,11 @@ Part          | Variant    | Cost  | Mass (T) |
 
 ### MKS Tundra MultiHub
 
-![MultiHub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multihub.png)
-
 > The Multi-Hub features attachment points at heights suitable at MKS 'Ranger', 'Tundra' (both 250 and 375) &'Duna' product lines.
 
-Cost  | Mass (T) | Max Crew |
------:|:--------:|:--------:|
-1,500 | 0.05     | 1        |
-
-The following resources may be stored in either of this module:
-
-Resource         | Default | Max  |
-:----------------|--------:|-----:|
-`ElectricCharge` | 100     | 100  |
+Part        | Cost  | Mass (T) | Max Crew | `ElectricCharge` |
+:----------:|------:|:--------:|:--------:|:----------------:|
+![multihub] | 1,500 | 0.05     | 1        | 100 / 100        |
 
 Here are some examples in use.
 
@@ -465,6 +459,7 @@ Resource           | Default | Max    |
 [shorthub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/Shorthub.png
 [minitruss]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/minitruss.png
 [multitruss]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multitruss.png
+[multihub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multihub.png
 
 [t22]: https://i.imgur.com/zdp92Ox.png
 [t23]: https://i.imgur.com/rVYpEd6.png
