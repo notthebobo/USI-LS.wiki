@@ -17,7 +17,7 @@ Many of the Tundra parts are modules that have the same form factor. The only ex
 
 ---
 
-# Construction
+# Connectors
 
 The various construction parts allow you to connect the other pieces to each other or other KSP parts.
 
