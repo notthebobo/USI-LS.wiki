@@ -69,12 +69,12 @@ Part              |Variant         | Cost  | Mass (T) | Reqd EC | Max Crew |
 
 >When you have to branch your base out, use this hub to link trusses and other modules.  Suitable for Tundra-250 modules and other base components.
 
-There are two hub variants: the full one with endcaps; and the short one without endcaps, which works better for inline connections.
+There are two hub variants: the full one with endcaps; and the short one without endcaps, which works better for inline connections. They can store a small amount of `ElectricCharge`.
 
-Part        | Variant | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | `ElectricCharge` |
-:----------:|:--------|:-----:|-------:|:--------:|--------:|:--------:|:----------------:|
-![2.5m-hub] | Full    | 2.5m  | 500    | 0.05     | 0.6/min | 1        | 100 / 100        |
-![shorthub] | Short   | 2.5m  | 1,500  | 0.50     | 0.6/min | 1        | 100 / 100        |
+Part        | Variant | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
+:----------:|:--------|:-----:|-------:|:--------:|--------:|:--------:|
+![2.5m-hub] | Full    | 2.5m  | 500    | 0.05     | 0.6/min | 1        |
+![shorthub] | Short   | 2.5m  | 1,500  | 0.50     | 0.6/min | 1        |
 
 ### MKS Tundra Trusses
 
@@ -91,17 +91,18 @@ Part          | Variant    | Cost  | Mass (T) |
 
 ### MKS Tundra MultiHub
 
-> The Multi-Hub features attachment points at heights suitable at MKS 'Ranger', 'Tundra' (both 250 and 375) &'Duna' product lines.
+> The Multi-Hub features attachment points at heights suitable at MKS 'Ranger', 'Tundra' (both 250 and 375) &'Duna' product lines. 
 
-Part        | Cost  | Mass (T) | Max Crew | `ElectricCharge` |
-:----------:|------:|:--------:|:--------:|:----------------:|
-![multihub] | 1,500 | 0.05     | 1        | 100 / 100        |
+The Multihub can store a small amount of `ElectricCharge`.
+
+Part        | Cost  | Mass (T) | Max Crew |
+:----------:|------:|:--------:|:--------:|
+![multihub] | 1,500 | 0.05     | 1        |
 
 Here are some examples in use.
 
 ![MultiHub - Duna Example](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/base%20examples/multihub%20duna-2.5.png)
 ![MultiHub – 2.5 to 3.75 Example](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/base%20examples/multitruss2.5-3.75.png)
-
 
 ### MKS Tundra NodeHelper
 
@@ -124,12 +125,12 @@ Life support modules work with the USI-LS mod to provide `Supplies`, create the 
 
 #### MKS Tundra Agriculture Module
 
->The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics. There are two sizes of the Agriculture module, 2.5m and 3.75m, and they can store specific resources internally.
+>The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics. There are two sizes of the Agriculture module, 2.5m and 3.75m, and they can store `ElectricCharge`, `ReplacementParts`, `Machinery`, and `Organics` internally.
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | `ElectricCharge` | `ReplacementParts` | `Machinery` | `Recyclables` | `Organics` |
-:-----:|------:|-------:|---------:|:-------:|:--------:|:----------------:|:------------------:|:-----------:|:-------------:|:----------:|
-![t22] | 2.5m  | 65,000 | 1.875    | 0.6/min | 2        | 1,000 / 1,000    | 200 / 200          | 100 / 100   | 0 / 100       | 0 / 100    |
-![t39] | 3.75m | 65,000 | 3.695    | 0.6/min | 4        | 1,000 / 1,000    | 400 / 400          | 5 / 400     | 0 / 400       | 0 / 400    |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
+:-----:|------:|-------:|---------:|:-------:|:--------:|
+![t22] | 2.5m  | 65,000 | 1.875    | 0.6/min | 2        |
+![t39] | 3.75m | 65,000 | 3.695    | 0.6/min | 4        |
 
 #### MKS Tundra Agriculture Support Module
 
