@@ -125,7 +125,9 @@ Life support modules work with the USI-LS mod to provide `Supplies`, create the 
 
 #### MKS Tundra Agriculture Module
 
->The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics. There are two sizes of the Agriculture module, 2.5m and 3.75m, and they can store `ElectricCharge`, `ReplacementParts`, `Machinery`, and `Organics` internally.
+>The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics. 
+
+There are two sizes of the Agriculture module, 2.5m and 3.75m, and they can store `ElectricCharge`, `ReplacementParts`, `Machinery`, and `Organics` internally.
 
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
 :-----:|------:|-------:|---------:|:-------:|:--------:|
@@ -134,22 +136,24 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
 
 #### MKS Tundra Agriculture Support Module
 
->The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials. It can store specific resources internally.
+>The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials. 
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |`ReplacementParts` | `Machinery` | `Recyclables` |
-:-----:|------:|-------:|---------:|--------:|:------:|:--------:|:-----------------:|:-----------:|:-------------:|
-![t32] | 3.75m | 65,000 | 3.471    | 1.7/min | 32     | 4        | 40 / 400          | 100 / 2,000 | 0 / 2,000     |
+The Agriculture Support Module can store `ReplacementParts` and `Machinery` internally.
+
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
+:-----:|------:|-------:|---------:|--------:|:------:|:--------:|
+![t32] | 3.75m | 65,000 | 3.471    | 1.7/min | 32     | 4        |
 
 #### MKS Tundra Kerbitat
 
 >The MKS Kerbitat crew support module can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
 
-There are two sizes of the Kerbitat module, 2.5m and 3.75m, and they can store specific resources internally.
+There are two sizes of the Kerbitat module, 2.5m and 3.75m, and they can store `ElectricCharge` and `ReplacementParts` internally.
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | `ElectricCharge` | `ReplacementParts` |
-:-----:|------:|-------:|---------:|--------:|:--------:|:----------------:|:------------------:|
-![t24] | 2.5m  | 65,000 | 7.65     | 0.6/min | 2        | 1,000 / 1,000    | 200 / 200          |
-![t38] | 3.75m | 65,000 | 9.48     | 0.6/min | 4        | 1,000 / 1,000    | 200 / 200          |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
+:-----:|------:|-------:|---------:|--------:|:--------:|
+![t24] | 2.5m  | 65,000 | 7.65     | 0.6/min | 2        |
+![t38] | 3.75m | 65,000 | 9.48     | 0.6/min | 4        |
 
 
 #### MKS Tundra Colonization Module
@@ -158,33 +162,33 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | `ElectricCharge` | `Re
 
 The 3.75m Module can enable 'Kolony Growth'.  This will generate a new Kerbal every 450 days so long as the module is active, you have crew capacity, and have at least one male and one female kerbal in your base.
 
-There are two sizes of the Colonization module, 2.5m and 3.75m, and they can store specific resources internally.
+There are two sizes of the Colonization module, 2.5m and 3.75m, and they can store `ElectricCharge` and `ReplacementParts` internally.
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | `ElectricCharge` | `ReplacementParts` |
-:-----:|------:|-------:|---------:|--------:|:--------:|:----------------:|:------------------:|
-![t27] | 2.5m  | 65,000 | 4.0      | 0.6/min | 2        | 1,000/1,000      | 200/200            |
-![t42] | 3.75m | 65,000 | 12.0     | 1.7/min | 6        |                  | 600/600            |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
+:-----:|------:|-------:|---------:|--------:|:--------:|
+![t27] | 2.5m  | 65,000 | 4.0      | 0.6/min | 2        |
+![t42] | 3.75m | 65,000 | 12.0     | 1.7/min | 6        |
 
 #### MKS Tundra Pioneer - Logistics Module
 
 > Designed to be one of the first parts of a long term colony, the Pioneer module features local logistics capabilities, basic training facilities, recycling facilities for life support, KerbNet access, and survey station capabilities for off-world construction.  Includes Logistics functionality that allows the vessel (and the resource warehouses attached directly to it) to participate in planetary logistics, taking or storing resources in planetary stockpiles.
 
-There is only one one size variant, 2.5m, and it can store specific resources internally.
+There is only one one size variant, 2.5m, and it can store `ElectricCharge`, `ReplacementParts`, and `Machinery` internally.
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | `ElectricCharge` | `ReplacementParts` | `Machinery`  | `Recyclables` | 
-:-----:|------:|-------:|---------:|--------:|:--------:|:----------------:|:------------------:|:------------:|:-------------:| 
-![t26] | 2.5m  | 65,000 | 1.6      | 0.6/min | 2        | 1,000 / 1,000    | 200 / 200          | 400 / 400    | 0 / 400       | 
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | 
+:-----:|------:|-------:|---------:|--------:|:--------:|
+![t26] | 2.5m  | 65,000 | 1.6      | 0.6/min | 2        |
 
 
 ### MKS Tundra Recycling Module
 
-> A large, mobile recycling plant that can take broken parts and othe recyclables, and reclaim a portion of their raw materials.
+> A large, mobile recycling plant that can take broken parts and other recyclables, and reclaim a portion of their raw materials.
 
-There is only one one size variant, 3.75m, and it can store specific resources internally.
+There is only one one size variant, 3.75m, and it can store `ReplacementParts`, `Machinery`, and `Recyclables` internally.
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |`ReplacementParts` | `Machinery`  | `Recyclables` |
-:-----:|------:|-------:|---------:|--------:|:------:|:--------:|:-----------------:|:------------:|:-------------:|
-![t35] | 3.75m | 65,000 | 3.416    | 1.7/min | 35     | 4        | 400 / 400         | 50 / 2,000   | 0 / 2,000     |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
+:-----:|------:|-------:|---------:|--------:|:------:|:--------:|
+![t35] | 3.75m | 65,000 | 3.416    | 1.7/min | 35     | 4        |
 
 ### Habitation
 
