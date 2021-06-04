@@ -27,51 +27,47 @@ The various construction parts allow you to connect the other pieces to each oth
 
 Part             | Size  | Cost | Mass (T) |
 :---------------:|------:|-----:|:--------:|
-![2.5m-end-cap]  |  2.5m | 500  | 0.05     |
-![3.75m-end-cap] | 3.75m | 500  | 0.05     |
+![2.5m-end-cap]  |  2.5m | 500  | 0.1      |
+![3.75m-end-cap] | 3.75m | 500  | 0.2      |
 
 ## MKS Tundra Airlocks
 
 >There are two airlocks provided:  The larger can be thought of as a separate docking module, complete with waiting area for four Kerbals.  The smaller (mini) version is a simple in-and-out affair for one Kerbal at a time.
 
-Part              |Variant         | Cost  | Mass (T) | Reqd EC | Max Crew |
-:----------------:|:---------------|------:|---------:|--------:|:--------:|
-![tundra-airlock] | Airlock        | 1,500 | 0.05     | 0.6/min | 4        |
-![mini-airlock]   | Airlock (Mini) | 1,500 | 0.05     | 0.0/min | 1        |
+Part              |Variant         | Cost  | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:----------------:|:---------------|------:|---------:|--------:|:--------:|:-------------------|
+![tundra-airlock] | Airlock        | 1,500 | 0.124    | 0.6/min | 4        | `ElectricCharge`   |
+![mini-airlock]   | Airlock (Mini) | 1,500 | 0.105    | 0.0/min | 1        | `ElectricCharge`   |
 
 ## MKS Tundra 2.5m Hub
 
 >When you have to branch your base out, use this hub to link trusses and other modules.  Suitable for Tundra-250 modules and other base components.
 
-There are two hub variants: the full one with endcaps; and the short one without endcaps, which works better for inline connections. They can store a small amount of `ElectricCharge`.
-
-Part        | Variant | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
-:----------:|:--------|:-----:|-------:|:--------:|--------:|:--------:|
-![2.5m-hub] | Full    | 2.5m  | 500    | 0.05     | 0.6/min | 1        |
-![shorthub] | Short   | 2.5m  | 1,500  | 0.50     | 0.6/min | 1        |
+Part        | Variant | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:----------:|:--------|:-----:|-------:|:--------:|--------:|:--------:|:-------------------|
+![2.5m-hub] | Full    | 2.5m  | 1,500  | 0.406    | 0.6/min | 1        | `ElectricCharge`   |
+![shorthub] | Short   | 2.5m  | 1,500  | 0.406    | 0.6/min | 1        | `ElectricCharge`   |
 
 ## MKS Tundra Trusses
 
 > A tube suitable for connecting various MKS modules.  Attachment styles include 'Ranger' style doughnut connectors, standard 1.25m nodes, and flush mounts suitable for linking trusses together, or attaching to larger surfaces.
 
-Two variants of the truss are provided. The larger MultiTruss has two connection points on each side while the smaller MinTruss has a single attachment point on each side.
+Two variants of the truss are provided. The larger MultiTruss has two connection points on each side while the smaller MiniTruss has a single attachment point on each side.
 
 Note that as of KSP release 1.10, MKS uses the stock welding capabilities to attach items.
 
 Part          | Variant    | Cost  | Mass (T) |
 :------------:|:-----------|------:|:--------:|
-![multitruss] | MultiTruss | 500   | 0.05     |
-![minitruss]  | MiniTruss  | 500   | 0.03     |
+![multitruss] | MultiTruss | 500   | 0.50     |
+![minitruss]  | MiniTruss  | 500   | 0.25     |
 
 ## MKS Tundra MultiHub
 
 > The Multi-Hub features attachment points at heights suitable at MKS 'Ranger', 'Tundra' (both 250 and 375) &'Duna' product lines. 
 
-The Multihub can store a small amount of `ElectricCharge`.
-
-Part        | Cost  | Mass (T) | Max Crew |
-:----------:|------:|:--------:|:--------:|
-![multihub] | 1,500 | 0.05     | 1        |
+Part        | Cost  | Mass (T) | Max Crew | Storable Resources |
+:----------:|------:|:--------:|:--------:|:-------------------|
+![multihub] | 1,500 | 0.506    | 1        | `ElectricCharge`   |
 
 Here are some examples in use.
 
@@ -96,22 +92,20 @@ Life support modules work with the USI-LS mod to provide `Supplies`, create the 
 
 >The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics. 
 
-There are two sizes of the Agriculture module, 2.5m and 3.75m, and they can store `ElectricCharge`, `ReplacementParts`, `Machinery`, and `Organics` internally.
-
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
-:-----:|------:|-------:|---------:|:-------:|:--------:|
-![t22] | 2.5m  | 65,000 | 1.875    | 0.6/min | 2        |
-![t39] | 3.75m | 65,000 | 3.695    | 0.6/min | 4        |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:-----:|------:|-------:|---------:|:-------:|:--------:|:-------------------|
+![t22] | 2.5m  |  8,000 | 3.1700   | 0.6/min | 2        | `ElectricCharge`, `Machinery`, `Organics` |
+![t39] | 3.75m | 13,600 | 3.3379   | 0.6/min | 4        | `ElectricCharge`, `Machinery`, `Organics` |
 
 ## MKS Tundra Agriculture Support Module
 
 >The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials. 
 
-The Agriculture Support Module can store `ReplacementParts` and `Machinery` internally.
+The Agriculture Support Module can store `ElectricCharge` and `Machinery` internally.
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
-:-----:|------:|-------:|---------:|--------:|:------:|:--------:|
-![t32] | 3.75m | 65,000 | 3.471    | 1.7/min | 32     | 4        |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
+![t32] | 3.75m | 55,620 | 3.473    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
 
 ## MKS Tundra Colonization Module
 
@@ -119,22 +113,18 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
 
 The 3.75m Module can enable 'Kolony Growth'.  This will generate a new Kerbal every 450 days so long as the module is active, you have crew capacity, and have at least one male and one female kerbal in your base.
 
-There are two sizes of the Colonization module, 2.5m and 3.75m, and they can store `ElectricCharge` and `ReplacementParts` internally.
-
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
-:-----:|------:|-------:|---------:|--------:|:--------:|
-![t27] | 2.5m  | 65,000 | 4.0      | 0.6/min | 2        |
-![t42] | 3.75m | 65,000 | 12.0     | 1.7/min | 6        |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
+![t27] | 2.5m  |  7,000 | 3.812    | 0.6/min | 2        | `ElectricCharge`   |
+![t42] | 3.75m | 21,000 | 11.436   | 1.7/min | 6        | `ElectricCharge`   |
 
 ## MKS Tundra Pioneer - Logistics Module
 
 > Designed to be one of the first parts of a long term colony, the Pioneer module features local logistics capabilities, basic training facilities, recycling facilities for life support, KerbNet access, and survey station capabilities for off-world construction.  Includes Logistics functionality that allows the vessel (and the resource warehouses attached directly to it) to participate in planetary logistics, taking or storing resources in planetary stockpiles.
 
-There is only one one size variant, 2.5m, and it can store `ElectricCharge`, `ReplacementParts`, and `Machinery` internally.
-
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | 
-:-----:|------:|-------:|---------:|--------:|:--------:|
-![t26] | 2.5m  | 65,000 | 1.6      | 0.6/min | 2        |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
+![t26] | 2.5m  | 24,000 | 2.924    | 0.6/min | 2        | `ElectricCharge`, `Machinery` |
 
 ## MKS Tundra Recycling Module
 
@@ -142,9 +132,9 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
 
 There is only one one size variant, 3.75m, and it can store `ReplacementParts`, `Machinery`, and `Recyclables` internally.
 
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
-:-----:|------:|-------:|---------:|--------:|:------:|:--------:|
-![t35] | 3.75m | 65,000 | 3.416    | 1.7/min | 35     | 4        |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
+![t35] | 3.75m | 56,410 | 3.229    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
 
 ---
 
@@ -158,33 +148,31 @@ Habitation modules increase the time a Kerbal can stay away from Kerbin without 
 
 >The MKS Kerbitat crew support module can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
 
-This module falls in both the Life Support and Habitation categories, depending on how you configure it. There are two sizes of the Kerbitat module, 2.5m and 3.75m, and they can store `ElectricCharge` and `ReplacementParts` internally.
-
-Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew |
-:-----:|------:|-------:|---------:|--------:|:--------:|
-![t24] | 2.5m  | 65,000 | 7.65     | 0.6/min | 2        |
-![t38] | 3.75m | 65,000 | 9.48     | 0.6/min | 4        |
+Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
+![t24] | 2.5m  |  8,000 | 7.462    | 0.6/min | 2        | `ElectricCharge`   |
+![t38] | 3.75m | 13,600 | 9.104    | 0.6/min | 4        | `ElectricCharge`   |
 
 ## MKS Tundra Expandable Habitats
 
 > An expandable module that can be configured as agricultural space or living space.
 
-There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively and they both can store `ElectricCharge` and `Machinery` internally. These modules can only be expanded with a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
+There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively. These modules can only be expanded by a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
 
-Part             | Size  | Cost  | Mass (T) | Reqd EC | `EC` and `MK` Required to Expand. |
-:---------------:|------:|------:|:--------:|--------:|:-----------:|
-![2.5m-habitat]  | 2.75m | 2,750 | 1.875    | 0.6/min | 100 / 1,000 |
-![3.75m-habitat] | 4.25m | 4,250 | 2.225    | 0.6/min | 500 / 8,000 |
+Part #           | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources            | `EC` and `MK` Required to Expand |
+:---------------:|------:|-------:|---------:|--------:|:--------:|:------------------------------|:-----------:|
+![2.5m-habitat]  | 2.75m | 17,750 | 1.8939   | 0.6/min | -        | `ElectricCharge`, `Machinery` | 100 / 1,000 |
+![3.75m-habitat] | 4.25m | 24,250 | 2.2439   | 0.6/min | -        | `ElectricCharge`, `Machinery` | 500 / 8,000 |
 
 # MKS Tundra Habitation Ring
 
 >All of the comforts of home in a convenient, expandable package.  Not for use as a bouncy castle.  Can be configured as agricultural space or living space.
 
-`Construction`, `ElectricCharge`, and `Machinery` resources may be stored internally. This module can only be expanded with a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
+This module can only be expanded by a Kerbal on EVA when sufficient `ElectricCharge` and `MaterialKits` are present.
 
-Part        | Cost  | Mass (T) | `EC` and `MK` Required to Expand. |
-:----------:|------:|---------:|:--------------:|
-![hab-ring] | 4,000 | 5.1888   | 4,000 / 46,000 |
+Part        | Cost    | Mass (T) | Storable Resources            |  `EC` and `MK` Required to Expand. |
+:----------:|--------:|---------:|:------------------------------|:---------------:|
+![hab-ring] | 100,000 | 7.0788   | `ElectricCharge`, `Machinery` |  4,000 / 46,000 |
 
 ---
 
