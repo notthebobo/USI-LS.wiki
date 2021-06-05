@@ -103,13 +103,11 @@ Part        | Cost    | Mass (T) | Storable Resources            |  `EC` and `MK
 
 ## MKS Tundra Inflatable Storage Module (ISM)
 
-_Need Picture_
-
 >An expandable module that can be configured to store a variety of resources.
 
- Cost   | Mass (T) |
--------:|---------:|
- 10,000 | 0.75     |
+Part           | Cost    | Mass (T) |
+:-------------:|--------:|---------:|
+_Need Picture_ |  10,000 | 0.75     |
 
 The following resources may be stored in this module:
 
