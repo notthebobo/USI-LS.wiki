@@ -109,33 +109,33 @@ Part           | Cost    | Mass (T) |
 :-------------:|--------:|---------:|
 _Need Picture_ |  10,000 | 0.75     |
 
-The following resources may be stored in this module:
+There are multiple configurations for the ISM, each with a different set and ratio of resources, as shown below. Then numbers are the storage(t) when the ISM is deflated. Multiply by 1,000 for inflated numbers.
 
-Resources | Storage(t) when deflated. Multiply by 1,000 for inflated numbers |
-:---------|:---------------------------------------------------|
-`Silicates`, `Silicon` | 55, 11 |
-`Substrate`, `Polymers` | 55, 11 / 11,000 |
-`ExoticMinerals`, `RefinedExotics`, `Chemicals`, `RareMetals` | 11.5, 11.5, 34.5, 11.5 |
-`Hydrates`, `Water` | 46, 23 |
-`Karbonite`, `Water` | 55, 11 |
-`Ore`, `Water` | 55, 11 |
-`Minerals`, `Chemicals` | 55, 11 |
-`Gypsum`, `Fertilizer`  | 46, 23 |
-`Minerals`, Fertilizer` | 55, 11 |
-`MetallicOre`, `Metals` | 55, 11 |
-`Ore`, `Oxidizer`, `LiquidFuel` | 55, 6.5, 5 |
-`Ore`, `LiquidFuel` | 55, 11 |
-`Ore`, `Monopropellant` | 55, 11 |
-`RefinedExotics`, `Sp`, `Silicon` | 4.4, 21.9, 43.8 |
-`Metals`, `MaterialKits`, `Chemicals`, `Polymers` | 14, 35, 7, 14 |
-`Substrate`, `Fertilizer`, `Organics`, `Water` | 30, 1, 8.6, 30.6 |
-`Ore`, `Fertilizer`, `Organics`, `Water` | 32, 1, 5.8, 32.0 |
-'Organics`, `ColonySupplies`, `MaterialKits`, `Sp` | 21, 35, 7, 7 |
-`Sp`, `Machinery`, `MaterialKits` | 7, 35, 28 |
-`Recyclables`, `Chemicals`, `Polymers`, `Metals` | 35, 7, 7, 7 |
-`Mulch`, `Supplies`, `Fertilizer` | 31, 35, 3.5 |
-`Substrate`, `Supplies`, `Fertilizer`, `Water` | 7, 7.8, 1, 78 |
-`Dirt`, `Supplies`, `Fertilizer`, `Water` | 34.2, 1.4, 1, 34.2 |
+Resources.  |
+:---------|
+`Silicates`(55), `Silicon`(11) |
+`Substrate`(55), `Polymers`(11) |
+`ExoticMinerals`(11.5), `RefinedExotics`(11.5), `Chemicals`(34.5), `RareMetals`(11.5) |
+`Hydrates`(46), `Water`(23) |
+`Karbonite`(55), `Water`(11) |
+`Ore`(5), `Water`(11) |
+`Minerals`(55), `Chemicals`(11) |
+`Gypsum`(46), `Fertilizer`(23) |
+`Minerals`(55), Fertilizer`(11) |
+`MetallicOre`(55), `Metals`(11) |
+`Ore`(55), `Oxidizer`(6.5), `LiquidFuel`(5) |
+`Ore`(55), `LiquidFuel`(11) |
+`Ore`(55), `Monopropellant`(11) |
+`RefinedExotics`(4.4), `Sp`(21.9), `Silicon`(43.8) |
+`Metals`(14), `MaterialKits`(35), `Chemicals`(7), `Polymers`(14) |
+`Substrate`(30), `Fertilizer`(1), `Organics`(8.6), `Water`(30.6) |
+`Ore`(32), `Fertilizer`(1), `Organics`(5.8), `Water`(32) |
+'Organics`(21), `ColonySupplies`(35), `MaterialKits`(7), `Sp`(7) |
+`Sp`(7), `Machinery`(35), `MaterialKits`(28) |
+`Recyclables`(35), `Chemicals`(7), `Polymers`(7), `Metals`(7) |
+`Mulch`(31), `Supplies`(35), `Fertilizer`(3.5) |
+`Substrate`(7), `Supplies`(7.8), `Fertilizer`(1), `Water`(78) |
+`Dirt`(34.2), `Supplies`(1.4), `Fertilizer`(1), `Water`(34.2) |
 
 ## MKS Tundra Kerbitats
 
