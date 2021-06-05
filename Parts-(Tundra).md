@@ -140,8 +140,6 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 
 >When mishaps befall your Kerbals, or when Kerbals become homesick, simply transfer them into the medical bay, and any scientist on your crew can help them become happy and healthy again.  Only works on Kerbals inside of the module, consumes ColonySupplies.
 
-There are two sizes of the Medical Bays: 2.5m and 3.75m. Each can store `ElectricCharge` and `ReplacementParts` internally.
-
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 :-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
 ![t50] | 2.5m  |  7,000 | 4.624    | 0.6/min | 4        | `ElectricCharge`   |
@@ -195,9 +193,7 @@ These parts support the operations of the primary Tundra parts and are found und
 
 ## MKS Tundra Agriculture Support Module
 
->The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials. 
-
-The Agriculture Support Module can store `ElectricCharge` and `Machinery` internally.
+>The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials.
 
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 :-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
@@ -207,8 +203,6 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 
 >An off-world manufacturing facility, capable of creating a variety of finished goods.
 
-The Assembly Plant can store `ReplacementParts`, and `Machinery` internally.
-
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources            |
 :-----:|------:|-------:|---------:|--------:|:--------:|:------------------------------|
 ![t34] | 3.75m | 55,620 | 3.477    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
@@ -216,8 +210,6 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources    
 ## MKS Tundra Industrial Refinery
 
 > A large refinery designed to support off-world resource exploitation on an industrial scale, with three configurable bays that can be set up to refine a variety of resources into useful products.
-
-The Industrial refinery can store `ReplacementParts`, and `Machinery` internally.
 
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources            |
 :-----:|------:|-------:|---------:|--------:|:--------:|:------------------------------|
