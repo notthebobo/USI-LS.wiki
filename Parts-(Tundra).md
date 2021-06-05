@@ -4,12 +4,12 @@ The Tundra series contains larger, more permanent parts, that can be used for pl
 
 The parts can be found in the VAB and SPH in several locations:
 
-* [Kolonization]
-* [Manufacturing]
+* [Kolonization](#kolonization)
+* [Manufacturing](#manufacturing)
 
 ![Kerbitat - 2.5m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
 
-Many of the Tundra parts are modules that have the same form factor. The only external differences are the number and image shown on the side, and some come in more than one size. Each module provides specific services related to life support, habitation, Manufacturing, career, or power. They can be connected sing the various hubs and stands.  Here are some examples in use.
+Many of the Tundra parts are modules that have the same form factor. The only external differences are the number and image shown on the side, and some come in more than one size. Each module provides specific services and some can be configured to perform different operations. They can be connected sing the various hubs and stands, as shown in these examples:
 
 ![MultiHub - Duna Example](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/base%20examples/multihub%20duna-2.5.png)
 ![MultiHub – 2.5 to 3.75 Example](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/base%20examples/multitruss2.5-3.75.png)
@@ -18,7 +18,7 @@ Many of the Tundra parts are modules that have the same form factor. The only ex
 
 # Kolonization
 
-These are the primary parts that are used on most bases, supporting the key MKS goals and allowing parts to be connected.
+These are the primary parts that are used on most bases, supporting the key MKS goals and allowing parts to be connected. They are found in the Kolonization tab in the VAB and SPH.
 
 ## MKS Tundra Trusses
 
