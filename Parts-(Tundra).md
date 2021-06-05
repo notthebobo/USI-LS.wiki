@@ -121,7 +121,7 @@ Resources |
 `Ore`(5), `Water`(11) |
 `Minerals`(55), `Chemicals`(11) |
 `Gypsum`(46), `Fertilizer`(23) |
-`Minerals`(55), Fertilizer`(11) |
+`Minerals`(55), `Fertilizer`(11) |
 `MetallicOre`(55), `Metals`(11) |
 `Ore`(55), `Oxidizer`(6.5), `LiquidFuel`(5) |
 `Ore`(55), `LiquidFuel`(11) |
@@ -130,7 +130,7 @@ Resources |
 `Metals`(14), `MaterialKits`(35), `Chemicals`(7), `Polymers`(14) |
 `Substrate`(30), `Fertilizer`(1), `Organics`(8.6), `Water`(30.6) |
 `Ore`(32), `Fertilizer`(1), `Organics`(5.8), `Water`(32) |
-'Organics`(21), `ColonySupplies`(35), `MaterialKits`(7), `Sp`(7) |
+`Organics`(21), `ColonySupplies`(35), `MaterialKits`(7), `Sp`(7) |
 `Sp`(7), `Machinery`(35), `MaterialKits`(28) |
 `Recyclables`(35), `Chemicals`(7), `Polymers`(7), `Metals`(7) |
 `Mulch`(31), `Supplies`(35), `Fertilizer`(3.5) |
