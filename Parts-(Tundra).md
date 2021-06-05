@@ -109,9 +109,9 @@ Part           | Cost    | Mass (T) |
 :-------------:|--------:|---------:|
 _Need Picture_ |  10,000 | 0.75     |
 
-There are multiple configurations for the ISM, each with a different set and ratio of resources, as shown below. Then numbers are the storage(t) when the ISM is deflated. Multiply by 1,000 for inflated numbers.
+There are multiple configurations for the ISM, each with a different set and ratio of resources, as shown below. The numbers are the storage(t) when the ISM is deflated. Multiply by 1,000 for the inflated numbers.
 
-Resources.  |
+Resources |
 :---------|
 `Silicates`(55), `Silicon`(11) |
 `Substrate`(55), `Polymers`(11) |
