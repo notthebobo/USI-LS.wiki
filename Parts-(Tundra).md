@@ -91,7 +91,7 @@ Part             | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Res
 ![2.5m-habitat]  | 2.75m | 17,750 | 1.8939   | 0.6/min | -        | `ElectricCharge`, `Machinery` | 100 / 1,000 |
 ![3.75m-habitat] | 4.25m | 24,250 | 2.2439   | 0.6/min | -        | `ElectricCharge`, `Machinery` | 500 / 8,000 |
 
-# MKS Tundra Habitation Ring
+## MKS Tundra Habitation Ring
 
 >All of the comforts of home in a convenient, expandable package.  Not for use as a bouncy castle.  Can be configured as agricultural space or living space.
 
@@ -113,19 +113,31 @@ _Need Picture_
 
 The following resources may be stored in this module:
 
-Resource           | Deflated Max | Inflated Max   |
-:------------------|--------:|------:|
-Raw Materials-1 (`MetallicOre`, `Substrate`, `Minerals`, `Water`) | 17.5 each | 1750 each |
-Refined Goods (`Chemicals`, `Polymers`, `Metals`) | 23 each | 2300 each |
-Equipment (`Machinery`, `Recyclables`, `Material Kits`) | 23 each | 2300 each |
-Refueling-1 (`LiquidFuel`, `Oxidizer`, `Karbonite` ) | 4.6, 4.6, 23 | 460, 460, 2300 |
-Refueling-2 (`Monopropellant`, `SolidFuel`, `LqdHydrogen` | 4.6, 4.6, 23 | 460, 460, 2300 |
-Supplies (`Supplies`, `Mulch`, `Fertilizer`) | 17.5, 17.5, 35 | 1750, 1750, 3500 |
-Agriculture (`Gypsum`, `Hydrates`, `Dirt`) | 23 each | 2300 each |
-Raw Materials-2 (`Ore`, `Uraninite`)  | 35 each | 3500 each |
-Exotic Resources (`RareMetals`, `ExoticMinerals`, `RefinedExotics`) | 23 each | 2300 each |
-Advanced Parts (`Silicates`, `Silicon`, `SpecializedParts`) | 23 each | 2300 each |
-Advanced Supplies (`ColonySupplies`, `Organics`) | 35 each | 3500 each |
+Resources | Storage (Inflated numbers are x 1,000 number shown |
+:---------|:---------------------------------------------------|
+`Silicates`, `Silicon` | 55, 11 |
+`Substrate`, `Polymers` | 55, 11 / 11,000 |
+`ExoticMinerals`, `RefinedExotics`, `Chemicals`, `RareMetals` | 11.5, 11.5, 34.5, 11.5 |
+`Hydrates`, `Water` | 46, 23 |
+`Karbonite`, `Water` | 55, 11 |
+`Ore`, `Water` | 55, 11 |
+`Minerals`, `Chemicals` | 55, 11 |
+`Gypsum`, `Fertilizer`  | 46, 23 |
+`Minerals`, Fertilizer` | 55, 11 |
+`MetallicOre`, `Metals` | 55, 11 |
+`Ore`, `Oxidizer`, `LiquidFuel` | 55, 6.5, 5 |
+`Ore`, `LiquidFuel` | 55, 11 |
+`Ore`, `Monopropellant` | 55, 11 |
+`RefinedExotics`, `Sp`, `Silicon` | 4.4, 21.9, 43.8 |
+`Metals`, `MaterialKits`, `Chemicals`, `Polymers` | 14, 35, 7, 14 |
+`Substrate`, `Fertilizer`, `Organics`, `Water` | 30, 1, 8.6, 30.6 |
+`Ore`, `Fertilizer`, `Organics`, `Water` | 32, 1, 5.8, 32.0 |
+'Organics`, `ColonySupplies`, `MaterialKits`, `Sp` | 21, 35, 7, 7 |
+`Sp`, `Machinery`, `MaterialKits` | 7, 35, 28 |
+`Recyclables`, `Chemicals`, `Polymers`, `Metals` | 35, 7, 7, 7 |
+`Mulch`, `Supplies`, `Fertilizer` | 31, 35, 3.5 |
+`Substrate`, `Supplies`, `Fertilizer`, `Water` | 7, 7.8, 1, 78 |
+`Dirt`, `Supplies`, `Fertilizer`, `Water` | 34.2, 1.4, 1, 34.2 |
 
 ## MKS Tundra Kerbitats
 
@@ -246,7 +258,6 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 :-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
 ![t35] | 3.75m | 56,410 | 3.229    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
-
 
 
 <!--- Image Resources -->
