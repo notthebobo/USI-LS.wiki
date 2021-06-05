@@ -111,7 +111,7 @@ _Need Picture_ |  10,000 | 0.75     |
 
 The following resources may be stored in this module:
 
-Resources | Storage (Inflated numbers are x 1,000 number shown |
+Resources | Storage(t) when deflated. Multiply by 1,000 for inflated numbers |
 :---------|:---------------------------------------------------|
 `Silicates`, `Silicon` | 55, 11 |
 `Substrate`, `Polymers` | 55, 11 / 11,000 |
