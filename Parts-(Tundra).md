@@ -191,6 +191,18 @@ Cost  | Mass (T) |
 
 These parts support the operations of the primary Tundra parts and are found under the Manufacturing tab.
 
+Part # | Name | Description | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
+:-----:|:-----|:------------|------:|-------:|---------:|--------:|:--------:|:-------------------|
+![t32] | Tundra Agriculture Support Module | The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials. |3.75m | 55,620 | 3.473    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
+![t34] | Tundra Assembly Plant | An off-world manufacturing facility, capable of creating a variety of finished goods. |3.75m | 55,620 | 3.477    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
+![t33] | Tundra Industrial Refinery | A large refinery designed to support off-world resource exploitation on an industrial scale, with three configurable bays that can be set up to refine a variety of resources into useful products. | 3.75m | 55,620 | 3.422    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
+![t37] | Tundra Industrial Regolith Sifter | Designed to take in vast amounts of dirt and extract it's useful contents, this industrial sifter redefines the meaning of 'Resource Exploitation' | 3.75m | 56,410 | 3.27     | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
+![t28] | Tundra Mobile Workshop | This workshop module is suitable for small-scale fabrication. Can also help increase efficiency when combined with a larger MKS Fabrication Module. | 2.5m  | 26,200 | 1.411    | 0.6/min | 2        | `ElectricCharge`, `Machinery`, `MaterialKits` |
+![t36] | Tundra Nuclear Fuel Plant | Processing plant for nuclear fuel production and refinement.  The centrifuge processes Uraninite using machines spinning really fast and produces EnrichedUranium.  DepletedFuel can also be reprocessed with USI Breeder technology, coaxing out every bit of `EnrichedUranium` left in the fuel. Suitable for interplanetary operations, spacecraft, stations, and surface bases (radiators not included.) Centrifuge not suitable for Kerbal entertainment purposes. | 3.75m | 93,600 | 3.413    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
+![t35] | Tundra Recycling Module | A large, mobile recycling plant that can take broken parts and other recyclables, and reclaim a portion of their raw materials. | 3.75m | 56,410 | 3.229    | 1.7/min | 4        | `ElectricCharge`, `Machinery` |
+
+
+
 ## MKS Tundra Agriculture Support Module
 
 >The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials.
@@ -225,7 +237,7 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources    
 
 ## MKS Tundra Mobile Workshop
 
->This workshop module is suitable for small-scale fabrication. Can also help increase efficiency when combined with a larger MKS Fabrication Module.'
+>This workshop module is suitable for small-scale fabrication. Can also help increase efficiency when combined with a larger MKS Fabrication Module.
 
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources            |
 :-----:|------:|-------:|---------:|--------:|:--------:|:------------------------------|
@@ -242,8 +254,6 @@ Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 ## MKS Tundra Recycling Module
 
 > A large, mobile recycling plant that can take broken parts and other recyclables, and reclaim a portion of their raw materials.
-
-There is only one one size variant, 3.75m, and it can store `ReplacementParts`, `Machinery`, and `Recyclables` internally.
 
 Part # | Size  | Cost   | Mass (T) | Reqd EC | Max Crew | Storable Resources |
 :-----:|------:|-------:|---------:|--------:|:--------:|:-------------------|
