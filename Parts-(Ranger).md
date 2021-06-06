@@ -45,31 +45,31 @@ Part | Name | Description | Cost | Mass (T) | Available Resources |
 
 The resources stored in the Ranger ISM vary depending on the texture chosen:
 
-Cargo                     |  Available Resources                                                                       |
-:------------------------:|:-------------------------------------------------------------------------------------------|
-Refine Silicon            | `Silicates` (55.0)  `Silicon` (11.0)                                                       |
-Refine Polymers           | `Substrate` (55.0)  `Polymers` (11.0)                                                      |
-Refine RefinedExotics     | `ExoticMinerals` (11.5)  `RareMetals` (11.5)  `Chemicals` (34.5)  `RefinedExotics` (11.5)  |
-Refine Water(Hyd)         | `Hydrates` (46.0)  `Water` (23.0)                                                          |
-Refine Water(Kar)         | `Karbonite` (55.0)  `Water` (11.0)                                                         |
-Refine Water(Ore)         | `Ore` (55.0)  `Water` (11.0)                                                               |
-Refine Chemicals          | `Minerals` (55.0)  `Chemicals` (11.0)                                                      |
-Refine Fertilizer(G)      | `Gypsum` (46.0)  `Fertilizer` (23.0)                                                       |
-Refine Fertilizer(M)      | `Minerals` (55.0)  `Fertilizer` (11.0)                                                     |
-Refine Metals             | `MetallicOre` (55.0)  `Metal` (11.0)                                                       |
-Refine LFO                | `Ore` (55.0)  `LiquidFuel` (6.1)  `Oxidizer` (5.0)                                         |
-Refine Liquid Fuel        | `Ore` (55.0)  `LiquidFuel` (11)                                                            |
-Refine Monopropellant     | `Ore` (55.0)  `MonoPropellant` (11)                                                        |
-Assemble SpecializedParts | `RefinedExotics` (4.4)  `Silicon` (43.8)  `SpecializedParts` (21.9)                        |
-Assemble MaterialKits     | `Metals` (14.0)  `Polymers` (14.0)  `Chemicals` (7.0)  `MaterialKits` (35.0)               |
-Assemble Organics(S)      | `Substrate` (30.6)  `Water` (30.6)  `Organics` (8.6)  `Fertilizer` (1.0)                   |
-Assemble Organics(D)      | `Dirt` (32.0)  `Water` (32.0)  `Organics` (5.8)  `Fertilizer` (1.0)                        |
-Assemble ColonySupplies   | `Organics` (21.0)  `SpecializedParts` (7.0)  `MaterialKits` (7.0)  `ColonySupplies` (35.0) |
-Assemble Machinery        | `SpecializedParts` (7.0)  `MaterialKits` (28.0)  `Machinery` (35.0)                        |
-Recycling                 | `Recyclables` (35.0)  `Metals` (7.0)  `Polymers` (7.0)  `Chemicals` (7.0)                  |
-Agroponics                | `Mulch` (31.5)  `Fertilizer` (3.5)  `Supplies` (35.0)                                      |
-Cultivate(S)              | `Substrate` (78.0)  `Water` (78.0)  `Fertilizer` (1.0)  `Supplies` (7.8)                   |
-Cultivate(D)              | `Dirt` (34.2)  `Water` (34.2)  `Fertilizer` (1.0)  `Supplies` (1.4)                        |
+|  Available Resources                                                                       |
+|:-------------------------------------------------------------------------------------------|
+| `Silicates` (55.0)  `Silicon` (11.0)                                                       |
+| `Substrate` (55.0)  `Polymers` (11.0)                                                      |
+| `ExoticMinerals` (11.5)  `RareMetals` (11.5)  `Chemicals` (34.5)  `RefinedExotics` (11.5)  |
+| `Hydrates` (46.0)  `Water` (23.0)                                                          |
+| `Karbonite` (55.0)  `Water` (11.0)                                                         |
+| `Ore` (55.0)  `Water` (11.0)                                                               |
+| `Minerals` (55.0)  `Chemicals` (11.0)                                                      |
+| `Gypsum` (46.0)  `Fertilizer` (23.0)                                                       |
+| `Minerals` (55.0)  `Fertilizer` (11.0)                                                     |
+| `MetallicOre` (55.0)  `Metal` (11.0)                                                       |
+| `Ore` (55.0)  `LiquidFuel` (6.1)  `Oxidizer` (5.0)                                         |
+| `Ore` (55.0)  `LiquidFuel` (11)                                                            |
+| `Ore` (55.0)  `MonoPropellant` (11)                                                        |
+| `RefinedExotics` (4.4)  `Silicon` (43.8)  `SpecializedParts` (21.9)                        |
+| `Metals` (14.0)  `Polymers` (14.0)  `Chemicals` (7.0)  `MaterialKits` (35.0)               |
+| `Substrate` (30.6)  `Water` (30.6)  `Organics` (8.6)  `Fertilizer` (1.0)                   |
+| `Dirt` (32.0)  `Water` (32.0)  `Organics` (5.8)  `Fertilizer` (1.0)                        |
+| `Organics` (21.0)  `SpecializedParts` (7.0)  `MaterialKits` (7.0)  `ColonySupplies` (35.0) |
+| `SpecializedParts` (7.0)  `MaterialKits` (28.0)  `Machinery` (35.0)                        |
+| `Recyclables` (35.0)  `Metals` (7.0)  `Polymers` (7.0)  `Chemicals` (7.0)                  |
+| `Mulch` (31.5)  `Fertilizer` (3.5)  `Supplies` (35.0)                                      |
+| `Substrate` (78.0)  `Water` (78.0)  `Fertilizer` (1.0)  `Supplies` (7.8)                   |
+| `Dirt` (34.2)  `Water` (34.2)  `Fertilizer` (1.0)  `Supplies` (1.4)                        |
 
 ## Manufacturing Modules
 
