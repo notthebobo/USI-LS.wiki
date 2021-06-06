@@ -27,61 +27,12 @@ Part | Name | Description | Cost   | Mass (T) | Max Crew | Available Resources |
 
 # Non-Crewed Modules
 
-### MKS Ranger Anchor Hub
-
-![MKS Ranger Anchor Hub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/anchorhub.png)
-
->A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base.
-
-Cost  | Mass (T) |
------:|:--------:|
-500   | 0.35     |
-
-No resources are stored in this module.
-
-### MKS Ranger Attachment Point
-
-![MKS Ranger Attachment Point](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/mountpoint.png)
-
->A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power.
-
-Cost  | Mass (T) |
------:|:--------:|
-450   | 0.15     |
-
-The following resources may be stored in this module:
-
-Resource         | Default | Max   |
------------------|--------:|------:|
-`ElectricCharge` | 1,000   | 1,000 |
-
-### MKS Ranger Ball Hub
-
-![MKS Ranger Ball Hub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/BallHub.png)
-
->A small inflatable-style hub for connecting tubes
-
-Cost  | Mass (T) | Max Crew | Crew Requirements  |
------:|:--------:|:--------:|:-------------------|
-500   | 0.25     | 0        | 0                  |
-
-No resources are stored in this module.
-
-### MKS Ranger Battery Pack
-
-![MKS Ranger Battery Pack](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/batpack.png)
-
->An external battery pack for your power hungry colony operations!
-
-Cost   | Mass (T) |
-------:|:--------:|
-1,000  | 0.30     |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max   |
-------------------|--------:|------:|
-`ElectricCharge`  | 6,000   | 6,000 |
+Part | Name | Description | Cost   | Mass (T) | Available Resources |
+:---:|:-----|:------------|-------:|:--------:|:--------------------|
+![ranger-anchor-hub]  Ranger Anchor Hub | A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base. | 500 | 0.35 | None |
+![ranger-attachment-point] | Ranger Attachment Point  | A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power. | 450 | 0.15 | `ElectricCharge`(1,000) |
+![ranger-ball-hub] | Ranger Ball Hub | A small inflatable-style hub for connecting tubes | 500 | 0.25 | None |
+![ranger-battery-pack] | Ranger Battery Pack | An external battery pack for your power hungry colony operations! | 1,000 | 0.30 | `ElectricCharge`(6,000) |
 
 ### MKS Ranger Inflatable Storage Module
 
@@ -241,4 +192,8 @@ Resource          | Default | Max  |
 [ranger-comm-lab]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/commpack.png
 [ranger-habitation]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png
 [ranger-inflatable-workshop]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Workshop%20Inflated.png
+[ranger-anchor-hub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/anchorhub.png
+[ranger-attachment-point]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/mountpoint.png
+[ranger-ball-hub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/BallHub.png
+[ranger-battery-pack]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/batpack.png
 
