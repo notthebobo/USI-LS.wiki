@@ -33,7 +33,7 @@ Part | Name | Description | Cost   | Mass (T) | Available Resources |
 ![ranger-attachment-point] | Ranger Attachment Point  | A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power. | 450 | 0.15 | `ElectricCharge`(1,000) |
 ![ranger-ball-hub] | Ranger Ball Hub | A small inflatable-style hub for connecting tubes | 500 | 0.25 | None |
 ![ranger-battery-pack] | Ranger Battery Pack | An external battery pack for your power hungry colony operations! | 1,000 | 0.30 | `ElectricCharge`(6,000) |
-[ranger-stack-adapter] | Ranger 2.5m Stack Adapter | Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub. | 200    | 0.25 | None |
+![ranger-stack-adapter] | Ranger 2.5m Stack Adapter | Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub. | 200    | 0.25 | None |
 
 
 ### MKS Ranger Inflatable Storage Module
