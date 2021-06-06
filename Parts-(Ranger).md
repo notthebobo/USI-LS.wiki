@@ -33,6 +33,8 @@ Part | Name | Description | Cost   | Mass (T) | Available Resources |
 ![ranger-attachment-point] | Ranger Attachment Point  | A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power. | 450 | 0.15 | `ElectricCharge`(1,000) |
 ![ranger-ball-hub] | Ranger Ball Hub | A small inflatable-style hub for connecting tubes | 500 | 0.25 | None |
 ![ranger-battery-pack] | Ranger Battery Pack | An external battery pack for your power hungry colony operations! | 1,000 | 0.30 | `ElectricCharge`(6,000) |
+[ranger-stack-adapter] | Ranger 2.5m Stack Adapter | Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub. | 200    | 0.25 | None |
+
 
 ### MKS Ranger Inflatable Storage Module
 
@@ -72,17 +74,7 @@ Agroponics                | `Mulch` (31.5)  `Fertilizer` (3.5)  `Supplies` (35.0
 Cultivate(S)              | `Substrate` (78.0)  `Water` (78.0)  `Fertilizer` (1.0)  `Supplies` (1.0)                   |
 Cultivate(D)              | `Dirt` (34.2)  `Water` (34.2)  `Fertilizer` (1.0)  `Supplies` (1.4)                        |
 
-### MKS Ranger 2.5m Stack Adapter
 
-![MKS Ranger 2.5m Stack Adapter](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/vbracket.png)
-
->Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub.
-
-Cost   | Mass (T) |
-------:|:--------:|
-200    | 0.25     |
-
-This module does not store any resources.
 
 ### MKS Ranger Thermal Control System
 
@@ -196,4 +188,5 @@ Resource          | Default | Max  |
 [ranger-attachment-point]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/mountpoint.png
 [ranger-ball-hub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/BallHub.png
 [ranger-battery-pack]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/batpack.png
+[ranger-stack-adapter]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/vbracket.png
 
