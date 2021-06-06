@@ -29,7 +29,7 @@ Part | Name | Description | Cost   | Mass (T) | Max Crew | Available Resources |
 
 Part | Name | Description | Cost   | Mass (T) | Available Resources |
 :---:|:-----|:------------|-------:|:--------:|:--------------------|
-![ranger-anchor-hub]  Ranger Anchor Hub | A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base. | 500 | 0.35 | None |
+![ranger-anchor-hub] | Ranger Anchor Hub | A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base. | 500 | 0.35 | None |
 ![ranger-attachment-point] | Ranger Attachment Point  | A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power. | 450 | 0.15 | `ElectricCharge`(1,000) |
 ![ranger-ball-hub] | Ranger Ball Hub | A small inflatable-style hub for connecting tubes | 500 | 0.25 | None |
 ![ranger-battery-pack] | Ranger Battery Pack | An external battery pack for your power hungry colony operations! | 1,000 | 0.30 | `ElectricCharge`(6,000) |
