@@ -14,7 +14,7 @@ Most of the modules can be established as one of several different [Resource Con
 
 # Crewed Modules
 
-Not all crewed modules can be crewed at launch.  Some must be deployed first and have the crew transferred from another part of the base.
+Not all crewed modules can be crewed at launch.  Some must be deployed first and have the crew transferred from another part of the base. In order for them to be deployed, they require an Engineer to go on EVA and the vessel to have specific amounts of `MaterialKits` and `SpecializedParts` (amounts shown in the VAB / SPH).
 
 Part | Name | Description | Cost   | Mass (T) | Max Crew | Available Resources |
 :---:|:-----|:------------|-------:|:--------:|:--------:|:--------------------|
