@@ -69,58 +69,13 @@ Cultivate(D)              | `Dirt` (34.2)  `Water` (34.2)  `Fertilizer` (1.0)  `
 
 ## Manufacturing Modules
 
-Manufacturing modules are designed to convert one or more resources into higher level resources.
+Manufacturing modules are designed to convert one or more resources into higher level resources. The are found under the Manufacturing tab in the VABand SPH.
 
-### MKS Ranger Crush-O-Matic Portable Extractor
-
-![Ranger portable extractor](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/crusher.png)
-
->A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. 
-
-Cost   | Mass (T) | Crew Requirements                     |
-------:|:--------:|:--------------------------------------|
-10,660 | 0.08     | Needs engineer for optimal efficiency |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max  |
-------------------|--------:|-----:|
-`Machinery`       | 30      | 30   |
-`Recyclables`     | 0       | 30   |
-
-### MKS Ranger Regolith Sifter
-
-![Ranger regolith sifter](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/sifter.png)
-
->Shovel in dirt, crank the handle, filter out useful stuff.  Useful during initial exploration due to it's light weight.  Limited to resources with a planetary abundance greater than 1%.
-
-Cost   | Mass (T) |
-------:|:---------|
-10,660 | 0.09     |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max  |
-------------------|--------:|-----:|
-`Machinery`       | 50      | 50   |
-`Recyclables`     | 0       | 50   |
-
-### MKS Ranger Smelt-O-Matic Portable Smelter
-
-![Ranger portable smelter](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/smelter.png)
-
->A lightweight multi-resource smelter designed for industrial use.  Can convert minerals, metallic ore, and substrate into useful products.  Ensure an experienced engineer is on board for optimal efficiency.
-
-Cost   | Mass (T) | Crew Requirements                     |
-------:|:--------:|:--------------------------------------|
-10,660 | 0.08     | Needs engineer for optimal efficiency |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max  |
-------------------|--------:|-----:|
-`Machinery`       | 30      | 30   |
-`Recyclables`     | 0       | 30   |
+Part | Name | Description | Cost   | Mass (T) | Available Resources |
+:---:|:-----|:------------|-------:|:--------:|:--------------------|
+![ranger-portable-extractor] | Ranger Crush-O-Matic Portable Extractor | A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. | 10,660 | 0.08 | `Machinery`(30) |
+![ranger-regolith-sifter] | Ranger Regolith Sifter | Shovel in dirt, crank the handle, filter out useful stuff.  Useful during initial exploration due to it's light weight.  Limited to resources with a planetary abundance greater than 1%. | 10,660 | 0.09 | `Machinery`(50) |
+![ranger-portable-smelter] | Ranger Smelt-O-Matic Portable Smelter | A lightweight multi-resource smelter designed for industrial use.  Can convert minerals, metallic ore, and substrate into useful products.  Ensure an experienced engineer is on board for optimal efficiency. | 10,660 | 0.08 | `Machinery`(30) |
 
 <!--- Asset Resources --->
 [ranger-agriculture-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20AG%20Expanded.png
@@ -138,3 +93,6 @@ Resource          | Default | Max  |
 [scout-200-power-pack]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/powerpack.png
 [scout-landing-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/scoutlander.png
 [ranger-inflatable-storage-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20ISM%20Inflated.png
+[ranger-portable-extractor]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/crusher.png
+[ranger-regolith-sifter]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/sifter.png
+[ranger-portable-smelter]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/smelter.png
