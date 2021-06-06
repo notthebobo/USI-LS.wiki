@@ -1,4 +1,4 @@
-_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0_
+_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 1.4.1_
 
 The Ranger series is designed to be the simplest way to start a base.  Most of the components are compressed for shipping and are then expanded in situ.  They trade-off ease of landing with the need to ship in large amounts of 'MaterialKits' to finish them off, with the additional need of large amounts of Electric Charge for deployment.  The real world analogy is the [Bigelow B.E.A.M.](https://bigelowaerospace.com/beam/).  While the B.E.A.M contains some equipment inside, most of the useful machinery, science equipment, and life support systems must be installed once the module is inflated.
 
@@ -12,7 +12,7 @@ Most of the modules can be established as one of several different [Resource Con
 
 ---
 
-## Crewed Modules
+# Crewed Modules
 
 Not all crewed modules can be crewed at launch.  Some must be deployed first and have the crew transferred from another part of the base.
 
@@ -22,50 +22,10 @@ Part | Name | Description | Cost   | Mass (T) | Max Crew | Available Resources |
 ![ranger-airlock] | Ranger Airlock | A small airlock suitable for attachment to MKS 'Ranger' or 'Duna' modules. | 1,450 | 0.15 | 1 | None  |
 ![ranger-auxiliary-control-module] | Ranger Auxiliary Control Module | When you don't have space for a full command pod, this Auxiliary Control Module includes basic flight controls and instrumentation for a single kerbal. | 7500 | 0.75 | 1 | `ElectricCharge`(500) |
 ![ranger-comm-lab] | Ranger Comm-Lab | A small lab with integrated communication capabilities, suitable for initial planetary exploration and ongoing research.  While the capabilities are inferior to the MPL, its compact size and lower mass make this an attractive option. | 7,500 | 0.75     | 1        | `ElectricCharge`(500) |
+![ranger-habitation] | Ranger Habitation | All of the comforts of home in a convenient, expandable package.  Can be configured as private living space (Habitation Extension) or outfitted as shared space (Habitation Multiplier). | 8,000 | 1.9 | 4 | `Machinery`(200), `Supplies`(200), `Mulch`(200) |
+[ranger-inflatable-workshop] | Ranger Inflatable Workshop | An inflatable workshop suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication module. | 27,360 | 1.832 | 2 | `MaterialKits`(200), `Machinery`(2,500), `SpecializedParts`(200) |
 
-### MKS Ranger Habitation
-
-![MKS Ranger Habitation – Expanded](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png)
-
->All of the comforts of home in a convenient, expandable package.  Can be configured as private living space (Habitation Extension) or outfitted as shared space (Habitation Multiplier).
-
-Cost  | Mass (T) | Max Crew | Crew Requirements       |
------:|:--------:|:--------:|:------------------------|
-8,000 | 1.9      | 4        | Module must be deployed |
-
-The following resources may be stored in this module:
-
-Resource           | Default | Max   |
--------------------|--------:|------:|
-`ReplacementParts` | 8,760   | 8,760 |
-`Construction`     | 0       | 8,000 |
-`Machinery`        | 200     | 200   |
-`Recyclables`      | 0       | 200   |
-`Supplies`         | 0       | 200   |
-`Mulch`            | 0       | 200   |
-
-### MKS Ranger Inflatable Workshop
-
-![MKS Ranger Inflatable Workshop – Expanded](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Workshop%20Inflated.png)
-
->An inflatable workshop suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication module.
-
-Cost   | Mass (T) | Max Crew | Crew Requirements       |
-------:|:--------:|:--------:|:------------------------|
-27,360 | 1.832    | 2        | Module must be deployed |
-
-The following resources may be stored in this module:
-
-Resource           | Default | Max   |
--------------------|--------:|------:|
-`Construction`     | 0       | 2,000 |
-`ReplacementParts` | 200     | 200   |
-`MaterialKits`     | 0       | 200   |
-`Machinery`        | 25      | 2,500 |
-`Recyclables`      | 0       | 2,500 |
-`SpecializedParts` | 0       | 200   |
-
-## Non-Crewed Modules
+# Non-Crewed Modules
 
 ### MKS Ranger Anchor Hub
 
@@ -279,4 +239,6 @@ Resource          | Default | Max  |
 [ranger-airlock]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/airlock.png
 [ranger-auxiliary-control-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/auxcontrol.png
 [ranger-comm-lab]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/commpack.png
+[ranger-habitation]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png
+[ranger-inflatable-workshop]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Workshop%20Inflated.png
 
