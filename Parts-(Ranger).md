@@ -34,6 +34,9 @@ Part | Name | Description | Cost   | Mass (T) | Available Resources |
 ![ranger-ball-hub] | Ranger Ball Hub | A small inflatable-style hub for connecting tubes | 500 | 0.25 | None |
 ![ranger-battery-pack] | Ranger Battery Pack | An external battery pack for your power hungry colony operations! | 1,000 | 0.30 | `ElectricCharge`(6,000) |
 ![ranger-stack-adapter] | Ranger 2.5m Stack Adapter | Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub. | 200    | 0.25 | None |
+![ranger-thermal-control-system] | Ranger Thermal Control System | This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles. | 450 | 0.15 | None |
+![scout-200-power-pack]  | Scout 200-Power Pack | Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present. | 7500 | 0.75 | `ElectricCharge'(1,000), `EnrichedPlutonium`(20) |
+![scout-landing-module] | Scout Landing Module | Light, with a wide landing stance, the Scout landing module is ideal for landing your first colony modules, even on rough terrain. | 200 | 1.5 | `ElectricCharge`(4,000) |
 
 
 ### MKS Ranger Inflatable Storage Module
@@ -73,54 +76,6 @@ Recycling                 | `Recyclables` (35.0)  `Metals` (7.0)  `Polymers` (7.
 Agroponics                | `Mulch` (31.5)  `Fertilizer` (3.5)  `Supplies` (35.0)                                      |
 Cultivate(S)              | `Substrate` (78.0)  `Water` (78.0)  `Fertilizer` (1.0)  `Supplies` (1.0)                   |
 Cultivate(D)              | `Dirt` (34.2)  `Water` (34.2)  `Fertilizer` (1.0)  `Supplies` (1.4)                        |
-
-
-
-### MKS Ranger Thermal Control System
-
-![MKS Ranger Thermal Control System](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/heatpump.png)
-
->This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles.
-
-Cost   | Mass (T) |
-------:|:--------:|
-450    | 0.15     |
-
-This module does not store any resources.
-
-### Scout 200-Power Pack
-
-![Scout 200-Power Pack](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/powerpack.png)
-
->Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present.
-
-Cost  | Mass (T) |
------:|:--------:|
-7500  | 0.75     |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max   |
-------------------|--------:|------:|
-Electric Charge   | 1,000   | 1,000 |
-Plutonium-238     | 20      | 20    |
-
-### Scout Landing Module
-
-![Scout Landing Module](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/scoutlander.png)
-
->Light, with a wide landing stance, the Scout landing module is ideal for landing your first colony modules, even on rough terrain.
-
-Cost  | Mass (T) |
------:|:--------:|
-200   | 1.5      |
-
-The following resources may be stored in this module:
-
-Resource          | Default | Max   |
-------------------|--------:|------:|
-`ElectricCharge`  | 4,000   | 4,000 |
-
 
 ## Manufacturing Modules
 
@@ -189,4 +144,7 @@ Resource          | Default | Max  |
 [ranger-ball-hub]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/BallHub.png
 [ranger-battery-pack]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/batpack.png
 [ranger-stack-adapter]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/vbracket.png
+[ranger-thermal-control-system]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/heatpump.png
+[scout-200-power-pack]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/powerpack.png
+[scout-landing-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/scoutlander.png
 
