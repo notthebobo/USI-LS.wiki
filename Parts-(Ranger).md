@@ -37,22 +37,12 @@ Part | Name | Description | Cost   | Mass (T) | Available Resources |
 ![ranger-thermal-control-system] | Ranger Thermal Control System | This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles. | 450 | 0.15 | None |
 ![scout-200-power-pack]  | Scout 200-Power Pack | Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present. | 7500 | 0.75 | `ElectricCharge'(1,000), `EnrichedPlutonium`(20) |
 ![scout-landing-module] | Scout Landing Module | Light, with a wide landing stance, the Scout landing module is ideal for landing your first colony modules, even on rough terrain. | 200 | 1.5 | `ElectricCharge`(4,000) |
+![ranger-inflatable-storage-module] | Ranger Inflatable Storage Module | A smaller version of the MKS ILM, suitable for storing smaller quantities of materials. | 1,500 | 0.75 | Multiple. See table below. |
 
-
-### MKS Ranger Inflatable Storage Module
-
-![MKS Ranger Inflatable Storage Module – Expanded](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20ISM%20Inflated.png)
-
->A smaller version of the MKS ILM, suitable for storing smaller quantities of materials.
-
-Cost   | Mass (T) |
-------:|:--------:|
-1,500  | 0.75     |
-
-The resources stored in this module vary depending on the texture chosen:
+The resources stored in the Ranger ISM vary depending on the texture chosen:
 
 Cargo                     |  Available Resources                                                                       |
-:------------------------:|:------------------------------------------------------------------------------------------|
+:------------------------:|:-------------------------------------------------------------------------------------------|
 Refine Silicon            | `Silicates` (55.0)  `Silicon` (11.0)                                                       |
 Refine Polymers           | `Substrate` (55.0)  `Polymers` (11.0)                                                      |
 Refine RefinedExotics     | `ExoticMinerals` (11.5)  `RareMetals` (11.5)  `Chemicals` (34.5)  `RefinedExotics` (11.5)  |
@@ -147,4 +137,4 @@ Resource          | Default | Max  |
 [ranger-thermal-control-system]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/heatpump.png
 [scout-200-power-pack]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/powerpack.png
 [scout-landing-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/scoutlander.png
-
+[ranger-inflatable-storage-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20ISM%20Inflated.png
