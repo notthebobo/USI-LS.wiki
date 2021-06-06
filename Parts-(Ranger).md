@@ -23,7 +23,7 @@ Part | Name | Description | Cost   | Mass (T) | Max Crew | Available Resources |
 ![ranger-auxiliary-control-module] | Ranger Auxiliary Control Module | When you don't have space for a full command pod, this Auxiliary Control Module includes basic flight controls and instrumentation for a single kerbal. | 7500 | 0.75 | 1 | `ElectricCharge`(500) |
 ![ranger-comm-lab] | Ranger Comm-Lab | A small lab with integrated communication capabilities, suitable for initial planetary exploration and ongoing research.  While the capabilities are inferior to the MPL, its compact size and lower mass make this an attractive option. | 7,500 | 0.75     | 1        | `ElectricCharge`(500) |
 ![ranger-habitation] | Ranger Habitation | All of the comforts of home in a convenient, expandable package.  Can be configured as private living space (Habitation Extension) or outfitted as shared space (Habitation Multiplier). | 8,000 | 1.9 | 4 | `Machinery`(200), `Supplies`(200), `Mulch`(200) |
-[ranger-inflatable-workshop] | Ranger Inflatable Workshop | An inflatable workshop suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication module. | 27,360 | 1.832 | 2 | `MaterialKits`(200), `Machinery`(2,500), `SpecializedParts`(200) |
+![ranger-inflatable-workshop] | Ranger Inflatable Workshop | An inflatable workshop suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication module. | 27,360 | 1.832 | 2 | `MaterialKits`(200), `Machinery`(2,500), `SpecializedParts`(200) |
 
 # Non-Crewed Modules
 
