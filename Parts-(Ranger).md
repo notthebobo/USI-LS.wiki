@@ -37,7 +37,7 @@ Part | Name | Description | Cost   | Mass (T) | Available Resources |
 ![ranger-thermal-control-system] | Ranger Thermal Control System | This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles. | 450 | 0.15 | None |
 ![scout-200-power-pack]  | Scout 200-Power Pack | Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present. | 7500 | 0.75 | `ElectricCharge'(1,000), `EnrichedPlutonium`(20) |
 ![scout-landing-module] | Scout Landing Module | Light, with a wide landing stance, the Scout landing module is ideal for landing your first colony modules, even on rough terrain. | 200 | 1.5 | `ElectricCharge`(4,000) |
-![ranger-inflatable-storage-module] | Ranger Inflatable Storage Module | A smaller version of the MKS ILM, suitable for storing smaller quantities of materials. | 1,500 | 0.75 | Multiple. See table below. |
+![ranger-inflatable-storage-module] | Ranger Inflatable Storage Module | A smaller version of the MKS ILM, suitable for storing smaller quantities of materials. This is deployed from within the vehicle. | 1,500 | 0.75 | Multiple. See table below. |
 
 The resources stored in the Ranger ISM vary depending on the texture chosen:
 
