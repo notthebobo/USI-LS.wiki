@@ -77,9 +77,9 @@ Manufacturing modules are designed to convert one or more resources into higher 
 
 Part | Name | Description | Cost   | Mass (T) | Available Resources |
 :---:|:-----|:------------|-------:|:--------:|:--------------------|
-![ranger-portable-extractor] | Ranger Crush-O-Matic Portable Extractor | A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. | 10,660 | 0.08 | `Machinery`(30) |
-![ranger-regolith-sifter] | Ranger Regolith Sifter | Shovel in dirt, crank the handle, filter out useful stuff.  Useful during initial exploration due to it's light weight.  Limited to resources with a planetary abundance greater than 1%. | 10,660 | 0.09 | `Machinery`(50) |
-![ranger-portable-smelter] | Ranger Smelt-O-Matic Portable Smelter | A lightweight multi-resource smelter designed for industrial use.  Can convert minerals, metallic ore, and substrate into useful products.  Ensure an experienced engineer is on board for optimal efficiency. | 10,660 | 0.08 | `Machinery`(30) |
+![ranger-portable-extractor] | Ranger Crush-O-Matic Portable Extractor | A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. | 1,684 | 0.1934 | `Machinery`(30) |
+![ranger-regolith-sifter] | Ranger Regolith Sifter | Shovel in dirt, crank the handle, filter out useful stuff.  Useful during initial exploration due to it's light weight.  Limited to resources with a planetary abundance greater than 1%. | 2,200 | 0.279 | `Machinery`(50) |
+![ranger-portable-smelter] | Ranger Smelt-O-Matic Portable Smelter | A lightweight multi-resource smelter designed for industrial use.  Can convert minerals, metallic ore, and substrate into useful products.  Ensure an experienced engineer is on board for optimal efficiency. | 1,684 | 0.1934 | `Machinery`(30) |
 
 <!--- Asset Resources --->
 [ranger-agriculture-module]: https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20AG%20Expanded.png
