@@ -1,5 +1,5 @@
 # Parts (Duna Series)
-_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 1.4.1_
+_This is accurate as of [USI Kolonization Systems (MKS)](https://github.com/UmbraSpaceIndustries/MKS/releases) version 1.4.1_
 
 The Duna series represents the medium-sized units of the five series.  The Duna elements are designed to be augmented by the [[Ranger Series | Parts (Ranger Series)]] inflatables.
 
