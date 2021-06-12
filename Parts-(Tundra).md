@@ -1,4 +1,4 @@
-_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 1.4.1_
+_This is accurate as of [USI Kolonization Systems (MKS)](https://github.com/UmbraSpaceIndustries/MKS/releases) version 1.4.1_
 
 The Tundra series contains larger, more permanent parts, that can be used for planetary or orbital stations.  Many of the components come in both a 2.5m and 3.75m configuration.
 
