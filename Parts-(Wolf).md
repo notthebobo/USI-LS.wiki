@@ -116,10 +116,15 @@ To produce this...  | Use this module... | With these inputs...                 
 # Terminals
 Terminals allow transport of kerbals from one depot to another, once a crew route has been established. They come in two sizes, 3.75m and 10m.
 
+<details>
+<summary>Click to see table</summary>
+
 Size   | Mass (tons) | Crew Capacity |
 -------|------------:|--------------:|
 3.75m  |      11.436 |             6 |
 10.00m |      23.095 |            12 |
+
+</details>
 
 # Harvesters
 Each harvester can be configured to extract a single resource. The smaller harvester does not require power but produces less product.
