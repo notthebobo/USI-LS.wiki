@@ -13,9 +13,9 @@ WOLF parts are designed to provide the "plumbing" required to support your colon
 Note that depots, containers, modules, and harvesters will disappear when used. This is intentional and is one of the selling points for WOLF, in that it allows you to define the functioning of the base without having to have a large part count.
 
 # Preparation Parts
-Use the Surface Scanning Module to perform a WOLF biome scan before building a depot. This allows the depot to know what resources are available for use. You must click 'Survey WOLF Biome' before building a depot.
+Use the **Surface Scanning Module** to perform a WOLF biome scan before building a depot. This allows the depot to know what resources are available for use. You must click 'Survey WOLF Biome' before building a depot.
 
-The WOLF Transport Computer is placed on vehicles before travelling from one biome to another in order to build routes between depots. Two different routes can be built, one for crew and one for cargo. See the other WOLF sections for more information.
+The **WOLF Transport Computer** is placed on vehicles before travelling from one biome to another in order to build routes between depots. Two different routes can be built, one for crew and one for cargo. See the other WOLF sections for more information.
 
 # Depot
 The depot is the first part of any WOLF installation. It is required for every WOLF installation.  All new depots come with 5 `Power` resources. Depots created in Kerbin biomes come with additional resources: 5 `Water`, 1 `Oxygen`, 1 `Food`, and 5 `MaterialKits`, and 5 additional `Power`.
