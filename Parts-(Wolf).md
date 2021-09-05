@@ -23,7 +23,10 @@ The depot is the first part of any WOLF installation. It is required for every W
 # Containers
 Containers are used when you want to define routes between depots. Attach the appropriate type of container, crew or cargo, in the appropriate size to your vehicle, then use the WOLF Transport Computer to start and end the route.
 
-Crew containers allow transport of kerbals between biomes in either Economy or Luxury class, as shown below.
+Crew containers allow transport of kerbals between biomes in either Economy or Luxury class.
+
+<details>
+<summary>Click to see table</summary>
 
 Size | Mass (tons) | Economy | Luxury |
 -----|------------:|--------:|-------:|
@@ -32,7 +35,12 @@ Size | Mass (tons) | Economy | Luxury |
 3.75m|        21.0 |      14 |      7 |
 5.0m |        45.0 |      30 |     15 |
 
+</details>
+
 Cargo containers  allow transport of different WOLF units
+
+<details>
+<summary>Click to see table</summary>
 
 Size | Mass (tons) | Payload |
 -----|------------:|--------:|
@@ -40,6 +48,8 @@ Size | Mass (tons) | Payload |
 2.5m |           3 |       3 |
 3.75m|           7 |       7 |
 5.0m |          15 |      15 |
+
+</details>
 
 # Hoppers
 The four hoppers each come in two sizes, 2.5m and 3.75m, and convert WOLF resources into standard resources at a fixed rate. Attach these parts to your bases to retrieve standard KSP resources that have ben extracted, refined, or transported by the WOLF system. There are four different functions: Fuel, Harvesting, Life Support, and Manufacturing.
@@ -57,19 +67,7 @@ Manufacturing | `Chemcals`, `Machinery`, `MaterialKits`, `Polymers`, `RefinedExo
 </details>
 
 # Modules
-Modules come in only the 1.25m form factor. They convert standard resources from a biome into WOLF resources. There are several different functions, shown graphically in [this diagram created by RoverDude](https://kerbal-forum-uploads.s3.us-west-2.amazonaws.com/monthly_2020_12/wolf.png.53d635bf5f1f4cc0e4e2f6286409d827.png) and listed below:
-* Agriculture
-* Bioreactor
-* Extractor
-* Fabricator
-* Habitation
-* Life Support
-* Maintenance
-* Power
-* Refinery
-* Science
-* Transport
-* Waste Recycler
+There are twelve modules and they only come the 1.25m form factor. They convert standard resources from a biome into WOLF resources. There are several different functions, shown graphically in [this diagram created by RoverDude](https://kerbal-forum-uploads.s3.us-west-2.amazonaws.com/monthly_2020_12/wolf.png.53d635bf5f1f4cc0e4e2f6286409d827.png) 
 
 When adding modules to a depot, use the Planner tab on the WOLF Dashboard to know what additional modules are required. The following table identifies which module is required to produce each WOLF resource. Note that some resources can be produced by multiple modules, the difference being the required inputs.
 
