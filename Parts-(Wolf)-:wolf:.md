@@ -1,6 +1,6 @@
 _**This page is under construction. Some part descriptions need to be expanded.**_
 
-WOLF parts are designed to provide the "plumbing" required to support your colonization efforts without having multiple large bases with huge part counts. The parts are divided into several types:
+:wolf: WOLF parts are designed to provide the "plumbing" required to support your colonization efforts without having multiple large bases with huge part counts. The parts are divided into several types:
 
 * [Preparation parts](*preparation-parts) The Surface Scanning Module and WOLF Transport Computer allow you to prepare and connect your depots. 
 * [Depot](#depot) The depot is the first part placed in a biome after a WOLF survey has been done. Only one depot is placed per biome.
